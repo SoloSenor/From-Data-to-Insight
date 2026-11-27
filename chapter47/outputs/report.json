@@ -1,0 +1,91 @@
+{
+  "design": "synthetic",
+  "reference_days": [
+    1,
+    420
+  ],
+  "forward_days": [
+    421,
+    600
+  ],
+  "selection": "max reference silhouette; ties favor smaller k",
+  "selected_k": 3,
+  "reference_trials": [
+    {
+      "k": 2,
+      "silhouette": 0.40152804282299903,
+      "min_seed_ari": 1.0
+    },
+    {
+      "k": 3,
+      "silhouette": 0.4999034092925524,
+      "min_seed_ari": 1.0
+    },
+    {
+      "k": 4,
+      "silhouette": 0.45306584899308905,
+      "min_seed_ari": 0.9918754344711942
+    },
+    {
+      "k": 5,
+      "silhouette": 0.42303026631683216,
+      "min_seed_ari": 0.9905909757844507
+    },
+    {
+      "k": 6,
+      "silhouette": 0.3924745012282519,
+      "min_seed_ari": 0.9884874295919769
+    }
+  ],
+  "features": [
+    "moisture",
+    "sensor_proxy",
+    "strength_signal",
+    "aux_counter"
+  ],
+  "forward_silhouette_in_scaled_4d": {
+    "raw_kmeans": 0.09962076630452137,
+    "scaled_kmeans": 0.5090937058706206,
+    "pca2_kmeans": 0.4692662740280012
+  },
+  "raw_scaled_forward_ari": -0.00439518257670302,
+  "scaled_pca2_forward_ari": 0.9020725272454887,
+  "pca2_variance_ratio": [
+    0.4993587580437654,
+    0.27073859886568075
+  ],
+  "ward_reference_silhouette": 0.4999034092925524,
+  "dbscan_reference": {
+    "eps": 0.55,
+    "min_samples": 8,
+    "noise": 48,
+    "n": 420,
+    "clusters": 3,
+    "retained_silhouette": 0.5471962554399474
+  },
+  "scaled_centers_original_units": [
+    [
+      11.076610458646616,
+      45.83663032330827,
+      20.357925315789473,
+      10036.17881137594
+    ],
+    [
+      9.057968034482759,
+      43.07924545517241,
+      23.216511020689655,
+      9976.337601572413
+    ],
+    [
+      6.869287859154931,
+      40.043469767605636,
+      20.625875091549297,
+      10010.902876521126
+    ]
+  ],
+  "forward_scaled_counts": [
+    61,
+    61,
+    58
+  ]
+}

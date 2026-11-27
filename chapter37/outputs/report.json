@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "n": 14,
+  "setting_center": 15.0,
+  "observed_overlap": [
+    14.0,
+    16.0
+  ],
+  "pearson": 0.39295262399668784,
+  "spearman": 0.2806631547652639,
+  "groups": {
+    "A": {
+      "n": 7,
+      "pearson": -0.9826073688810351,
+      "spearman": -0.9910312089651149,
+      "slope": -1.9999999999999967
+    },
+    "B": {
+      "n": 7,
+      "pearson": -0.9826073688810351,
+      "spearman": -0.9910312089651149,
+      "slope": -1.999999999999998
+    }
+  },
+  "pooled_beta": [
+    74.99999999999999,
+    1.5000000000000007
+  ],
+  "adjusted_columns": [
+    "intercept_at_center_A",
+    "setting_centered",
+    "line_B"
+  ],
+  "adjusted_beta": [
+    60.99999999999998,
+    -2.0,
+    28.000000000000018
+  ],
+  "sse": {
+    "pooled": 1380.0,
+    "adjusted": 8.0
+  },
+  "vif": [
+    1.9999999999999996,
+    2.0
+  ],
+  "interpretation": "Descriptive association, not causation"
+}

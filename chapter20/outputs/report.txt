@@ -1,0 +1,10 @@
+Synthetic shipment reconciliation
+input_rows=8
+joined_rows=8
+total_kg=430
+matched_rows=6
+matched_kg=400
+unmatched_rows=2
+unmatched_kg=30
+unused_lookup_rows=1
+group_rows=7

@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "assignment": "independent_bernoulli_0.5",
+  "counts": {
+    "A": [
+      2000,
+      400,
+      80
+    ],
+    "B": [
+      2000,
+      520,
+      130
+    ]
+  },
+  "nominal_individual_ci": 0.95,
+  "detected_srm_p": 1.0,
+  "metrics": {
+    "conversion": {
+      "a": 0.2,
+      "b": 0.26,
+      "diff": 0.06,
+      "low": 0.03393986726307572,
+      "high": 0.08596486408694287
+    },
+    "complaint": {
+      "a": 0.04,
+      "b": 0.065,
+      "diff": 0.025,
+      "low": 0.011207786554263618,
+      "high": 0.03899690739704246
+    }
+  },
+  "plan": {
+    "last_start_day": 14,
+    "followup_days": 7,
+    "snapshot_day": 21,
+    "min_per_arm": 1900,
+    "min_gain": 0.02,
+    "max_harm": 0.01,
+    "srm_alpha": 0.001,
+    "value_per_conversion": 8,
+    "cost_per_complaint": 12,
+    "cost_per_unit": 0.1
+  },
+  "decision": "hold",
+  "sensitivity_not_a_ci": {
+    "point": 0.07999999999999993,
+    "lower_endpoint_scenario": -0.2964439506599038,
+    "upper_endpoint_scenario": 0.45322547404437963
+  }
+}

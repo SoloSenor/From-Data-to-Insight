@@ -1,0 +1,56 @@
+{
+  "synthetic": true,
+  "family_alpha": 0.05,
+  "intervals": "individual_95_percent",
+  "one_test_per_scenario": true,
+  "scenarios": [
+    {
+      "scenario": "binary",
+      "method": "fisher_exact",
+      "n": 40,
+      "effect": 0.24999999999999997,
+      "effect_scale": "risk_difference",
+      "statistic": 0.20634920634920634,
+      "p": 0.12738612738612737,
+      "ci_low": null,
+      "ci_high": null,
+      "p_holm": 0.25477225477225474
+    },
+    {
+      "scenario": "independent",
+      "method": "welch_t",
+      "n": 13,
+      "effect": 1.8095238095238084,
+      "effect_scale": "mean_difference",
+      "statistic": 1.2831688255610303,
+      "p": 0.2262253293221403,
+      "ci_low": -1.300462037684178,
+      "ci_high": 4.919509656731795,
+      "p_holm": 0.25477225477225474
+    },
+    {
+      "scenario": "multiple",
+      "method": "one_way_anova",
+      "n": 15,
+      "effect": 0.5909090909090908,
+      "effect_scale": "eta_squared",
+      "statistic": 8.666666666666668,
+      "p": 0.004687259216589209,
+      "ci_low": null,
+      "ci_high": null,
+      "p_holm": 0.018749036866356837
+    },
+    {
+      "scenario": "paired",
+      "method": "paired_t",
+      "n": 6,
+      "effect": 1.3333333333333333,
+      "effect_scale": "mean_difference",
+      "statistic": 2.3904572186687876,
+      "p": 0.06235241600215034,
+      "ci_low": -0.10046871120766077,
+      "ci_high": 2.767135377874327,
+      "p_holm": 0.18705724800645102
+    }
+  ]
+}

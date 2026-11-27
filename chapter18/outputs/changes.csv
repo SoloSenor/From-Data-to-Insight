@@ -1,0 +1,31 @@
+batch_id,field,source_value,source_unit,target_value,state,reason
+B01,shift,Day,,A,observed,approved_alias
+B02,shift, A ,,A,observed,approved_alias
+B02,mass_g,1.015,kg,1015,observed,unit_conversion
+B02,moisture_pct,0.079,fraction,7.9,observed,unit_conversion
+B03,shift,day,,A,observed,approved_alias
+B03,moisture_pct,,pct,,missing,source_token
+B04,shift,DAY,,A,observed,approved_alias
+B04,mass_g,unknown,g,,unknown,source_token
+B04,moisture_pct,unknown,pct,,unknown,source_token
+B05,shift,Night,,B,observed,approved_alias
+B05,mass_g,1015000,mg,1015,observed,unit_conversion
+B06,shift, B ,,B,observed,approved_alias
+B06,mass_g,1.006,KG,1006,observed,unit_conversion
+B06,moisture_pct,0.093,fraction,9.3,observed,unit_conversion
+B07,shift,night,,B,observed,approved_alias
+B07,mass_g,N/A,,,not_applicable,source_token
+B07,moisture_pct,N/A,,,not_applicable,source_token
+B08,shift,Night,,B,observed,approved_alias
+B08,mass_g,950,oz,,invalid,unrecognized_unit
+B08,moisture_pct,9,pp,,invalid,unrecognized_unit
+B09,shift,a,,A,observed,approved_alias
+B10,shift,b,,B,observed,approved_alias
+B10,moisture_pct,110,pct,,invalid,outside_range
+B11,shift,swing,,,invalid,unrecognized_shift
+B12,shift,night,,B,observed,approved_alias
+B12,mass_g,"1,015",g,,invalid,unrecognized_number_format
+B12,moisture_pct,-,pct,,missing,source_token
+B13,moisture_pct,0.084,fraction,8.4,observed,unit_conversion
+B14,mass_g,1.010,kg,1010,observed,unit_conversion
+B14,moisture_pct,9.0,pct,9,observed,canonical_format

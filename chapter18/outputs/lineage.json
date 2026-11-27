@@ -1,0 +1,7 @@
+{
+  "imputed": false,
+  "input_bytes": 415,
+  "input_sha256": "8bc1ceac3d642fba045416e3682d9cd91cb7edab692820662ce7b8a9c13b484a",
+  "policy": "lab-clean-v1",
+  "retained_rows": 14
+}

@@ -1,0 +1,1 @@
+"""Educational study design lab."""

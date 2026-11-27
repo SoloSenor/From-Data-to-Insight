@@ -1,0 +1,32 @@
+{
+  "input_sha256": {
+    "jan.csv": "8e54d959557fae6b81dfed853c1059a34e0bc14817c59757472c326a5266d602",
+    "feb.csv": "9e96badbb586d13feb5599b6fc435065052296041bcdf25e9927eea35dde1d1c",
+    "sites.csv": "29e34a8f1c0fd376453163a34ba6faa2a7bc9acc3e3ca19577cd9cd86a7d6a7e"
+  },
+  "join": "left",
+  "cardinality": "many_to_one",
+  "key": "site_id",
+  "wide_blank": "no shipment for site/month",
+  "totals": {
+    "input_rows": 8,
+    "joined_rows": 8,
+    "total_kg": 430,
+    "matched_rows": 6,
+    "matched_kg": 400,
+    "unmatched_rows": 2,
+    "unmatched_kg": 30,
+    "unused_lookup_rows": 1,
+    "group_rows": 7,
+    "months": {
+      "Jan": {
+        "rows": 4,
+        "kg": 250
+      },
+      "Feb": {
+        "rows": 4,
+        "kg": 180
+      }
+    }
+  }
+}

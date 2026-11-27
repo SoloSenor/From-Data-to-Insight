@@ -1,0 +1,15 @@
+batch_id,shift_raw,mass_value,mass_unit,moisture_value,moisture_unit
+B01,Day,1020,g,8.2,pct
+B02, A ,1.015,kg,0.079,fraction
+B03,day,998,g,,pct
+B04,DAY,unknown,g,unknown,pct
+B05,Night,1015000,mg,9.1,pct
+B06, B ,1.006,KG,0.093,fraction
+B07,night,N/A,,N/A,
+B08,Night,950,oz,9,pp
+B09,a,0,g,0,pct
+B10,b,1004,g,110,pct
+B11,swing,1009,g,8.5,pct
+B12,night,"1,015",g,-,pct
+B13,A,1001,g,0.084,fraction
+B14,B,1.010,kg,9.0,pct

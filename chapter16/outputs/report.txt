@@ -1,0 +1,5 @@
+Sales snapshot | amounts in CU
+Channel  Orders  Net_n  Net_sum  Net_med  Pair_n  Pearson  Spearman
+ALL          12     11   863.00    54.00      10    0.777     0.527
+Store         6      6   286.00    49.00       5   -0.994    -1.000
+Web           6      5   577.00   115.00       5   -0.932    -0.900

@@ -1,0 +1,6 @@
+batch_id,target_mm,probe_a_mm,probe_b_mm,probe_c_mm
+B01,100,100,103,98
+B02,110,107,112,
+B03,90,91,,90
+B04,100,,,
+B05,80,82,79,79

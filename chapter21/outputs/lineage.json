@@ -1,0 +1,19 @@
+{
+  "input_sha256": "6ceebe0d3e3ea18667b63153036f32c62833ec0fe22974694f14ec9f364465cc",
+  "timezone": "Asia/Tehran",
+  "start_local": "2025-06-01",
+  "end_local_exclusive": "2025-06-05",
+  "as_of_utc": "2025-06-05T08:30:00+00:00",
+  "covered_through_utc": "2025-06-04T08:30:00+00:00",
+  "input_rows": 10,
+  "status_counts": {
+    "included": 4,
+    "outside_window": 2,
+    "not_yet_received": 2,
+    "missing_timestamp": 1,
+    "invalid_timestamp": 1,
+    "invalid_weight": 0,
+    "arrival_before_event": 0
+  },
+  "included_kg": 18
+}

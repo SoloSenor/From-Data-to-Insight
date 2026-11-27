@@ -1,0 +1,69 @@
+{
+  "scope": "Synthetic only; no operational or causal claim from these files",
+  "observational": {
+    "units": 10,
+    "readings": 20,
+    "naive_reading_difference": -10.0,
+    "crude_unit_difference": -10.0,
+    "equal_block_difference": 2.0,
+    "blocks": [
+      {
+        "block": "H",
+        "control_units": 4,
+        "treated_units": 1,
+        "difference": 2.0
+      },
+      {
+        "block": "L",
+        "control_units": 1,
+        "treated_units": 4,
+        "difference": 2.0
+      }
+    ]
+  },
+  "randomized_block_demo": {
+    "units": 12,
+    "readings": 30,
+    "naive_reading_difference": 1.0,
+    "crude_unit_difference": 2.0,
+    "equal_block_difference": 2.0,
+    "blocks": [
+      {
+        "block": "P01",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 1.0
+      },
+      {
+        "block": "P02",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 1.0
+      },
+      {
+        "block": "P03",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 3.0
+      },
+      {
+        "block": "P04",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 3.0
+      },
+      {
+        "block": "P05",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 1.0
+      },
+      {
+        "block": "P06",
+        "control_units": 1,
+        "treated_units": 1,
+        "difference": 3.0
+      }
+    ]
+  }
+}

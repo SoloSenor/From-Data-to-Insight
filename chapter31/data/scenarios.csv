@@ -1,0 +1,7 @@
+model,n,reps,level
+normal,5,10000,0.95
+normal,20,10000,0.95
+normal,80,10000,0.95
+shifted_exponential,5,10000,0.95
+shifted_exponential,20,10000,0.95
+shifted_exponential,80,10000,0.95

@@ -1,0 +1,9 @@
+shipment_id,site_id,kg,month,site_name,match_status
+T01,001,120,Jan,North,both
+T02,002,80,Jan,East,both
+T03,001,30,Jan,North,both
+T04,009,20,Jan,,left_only
+T05,001,110,Feb,North,both
+T06,002,0,Feb,East,both
+T07,003,60,Feb,West,both
+T08,009,10,Feb,,left_only

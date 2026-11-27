@@ -1,0 +1,316 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "3\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "3\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "[3, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "4\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "t=4.294, p=0.0078\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "[2.44, 9.73]\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "t=1.441, p=0.2452\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "[20, 20]\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "25.0 percentage points\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "odds_ratio=0.206, p=0.1274\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "[[4.5, 15.5], [4.5, 15.5]]\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "chi2=4.604, p=0.0319\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "0.1094\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "[9, 10, 13]\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "F=13.000, p=0.0066\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "2 12\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "[1.0, 2.0, 3.0]\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "10\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "6\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "20 0.1\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "0.25\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "3.0 0.7\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "2.0 0.1875\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "0.0167\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "[0.06, 0.015, 0.06]\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "[('binary', 'fisher_exact'), ('independent', 'welch_t'), ('multiple', 'one_way_anova'), ('paired', 'paired_t')]\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "binary: 0.1274 -> 0.2548\nindependent: 0.2262 -> 0.2548\nmultiple: 0.0047 -> 0.0187\npaired: 0.0624 -> 0.1871\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "['binary', 'multiple']\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "True 4\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "3\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "[2, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "4.978\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "10.0 percentage points\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "0.2941\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "0.21875\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "13.0\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "32\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "6.0\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "[0.06, 0.009, 0.5]\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "['multiple']\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "0.25 40\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "-2\n",
+      "exception": null,
+      "correct_stdout": "2\n",
+      "corrected_source": "print(12-10)\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "0.5\n",
+      "exception": null,
+      "correct_stdout": "0.25\n",
+      "corrected_source": "print(5/20)\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "True\n",
+      "exception": null,
+      "correct_stdout": "False\n",
+      "corrected_source": "p = .02\nprint(p < .05/3)\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "2\n",
+      "exception": null,
+      "correct_stdout": "0\n",
+      "corrected_source": "right = ['A','B']\nwrong = ['B','A']\ncorrect = ['A','B']\nprint(0 if right == correct else 2)\n"
+    }
+  ]
+}

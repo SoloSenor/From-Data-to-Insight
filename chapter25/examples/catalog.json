@@ -1,0 +1,312 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "16 001 True\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "16 15\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "shift     day  night\nperiod              \nbaseline    6      2\ncurrent     2      6\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "['016']\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "baseline day 6/6 100.0%\nbaseline night 2/2 100.0%\ncurrent day 2/2 100.0%\ncurrent night 5/6 83.3%\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "[('baseline', 'night'), ('current', 'day')]\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "baseline 8 330.00 N\ncurrent 7 312.14 N\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "baseline day 6 345.00 N\nbaseline night 2 285.00 N\ncurrent day 2 355.00 N\ncurrent night 5 295.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "baseline day=75.00% night=25.00%\ncurrent day=28.57% night=71.43%\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "330.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "baseline 330.00 N\ncurrent 312.14 N\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "day +10.00 N\nnight +10.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "baseline 330.00 N\ncurrent 340.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "315.00 325.00\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "observed -17.86 N\nbaseline_measured +10.00 N\nequal_shift +10.00 N\ncurrent_measured +10.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "0.25 10.0\n0.50 10.0\n0.75 10.0\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "0.25 -10.0\n0.50 0.0\n0.75 10.0\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "reference baseline_measured\nwithin_shift_n +10.00\ncomposition_at_current_means_n -27.86\nobserved_change_n -17.86\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "1 0 0.0 True\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "No measured value for positive weight: current/day\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "285.0 295.0\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "registered=75.00%; measured=71.43%\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "all 15 -0.711\nday 8 +0.717\nnight 7 +0.594\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "test method changed -> compare lab procedures\nfeed mix changed -> check feed records\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "comparison.csv, comparison.png, quality.json, shift-summary.csv\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "Observed: -17.86 N\nFixed baseline mix: +10.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "verify missing lab record\nconfirm comparable methods\nrepeat on independent batches\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "baseline 75.00%\ncurrent 28.57%\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "current night 1\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "observed -17.86\nday +10.00\nnight +10.00\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "312.14 N\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "302.14 -> 312.14 N\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "-27.86 N\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "day=0.25; change=0.00\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "0 0 True\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "331.00 N; change +10.00 N\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "-25.83 N\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "Observation: each observed shift mean rose by 10 N.\nNext check: compare test procedures and calibration logs.\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "KeyError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "315.00\n",
+      "exception": null,
+      "correct_stdout": "330.00\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "-17.86\n",
+      "exception": null,
+      "correct_stdout": "10.00\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "75.00%\n",
+      "exception": null,
+      "correct_stdout": "71.43%\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "273.12\n",
+      "exception": null,
+      "correct_stdout": "312.14\n"
+    }
+  ]
+}

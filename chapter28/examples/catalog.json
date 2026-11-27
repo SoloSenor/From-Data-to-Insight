@@ -1,0 +1,316 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "[1, 2, 3, 4, 5, 6]\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "[2, 4, 6] 0.5\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "[(0, 0), (0, 1), (1, 0), (1, 1)]\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "3 2\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "0.7\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "0.517747\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "671 1296 0.517747\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "copied=0.166667, independent=0.517747\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "[2, 5, 1, 2, 2, 2]\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "1 6\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "PCG64 1.26.4\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "(0,) 67\n(1,) 27\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "16\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "[0, 1, 0, 0, 0, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "(6, 4) 24\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "[1, 0, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "2 5 0.4\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "[1.0, 0.5, 0.333, 0.5, 0.6, 0.5]\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "0.515900\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "exact=0.517747, delta=-0.001847\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "0.003533\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "1000 0.015811\n4000 0.007906\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "0.522\n0.514\n0.501\n0.492\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "0 0.00001\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "0 0\n1 10\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "0.5\n0.333\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "biased 0.250 20000 2024-demo\nfair 0.167 20000 2024-demo\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "0.333333\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "0.5\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "0.437500\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "2 3 0.666667\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "['B', 'A', 'A', 'B', 'A']\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "10 0.6810 -0.0026\n11 0.6883 +0.0047\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "10000\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "+1.60\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "copied=0.500, independent=0.875\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "direct=0.0e+00, stable=4.0e-20\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "biased True\nfair True\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "[1, 2, 3, 4, 5]\n",
+      "exception": null,
+      "correct_stdout": "[1, 2, 3, 4, 5, 6]\n",
+      "corrected_source": "import numpy as np\nprint(np.arange(1, 7).tolist())\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "[1, 0, 1]\n",
+      "exception": null,
+      "correct_stdout": "[1, 0]\n",
+      "corrected_source": "import numpy as np\nx = np.array([[1, 0, 1], [0, 0, 0]])\nprint(x.any(axis=1).astype(int).tolist())\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "[0.512, 0.512, 0.512]\n",
+      "exception": null,
+      "correct_stdout": "[0.512, 0.95, 0.144]\n",
+      "corrected_source": "import numpy as np\nrng = np.random.default_rng(1)\nx = [round(rng.random(), 3) for _ in range(3)]\nprint(x)\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "0.25\n",
+      "exception": null,
+      "correct_stdout": "0.5\n",
+      "corrected_source": "import numpy as np\nx = np.array([[1, 0], [0, 0]])\nprint(x.any(axis=1).sum() / x.shape[0])\n"
+    }
+  ]
+}

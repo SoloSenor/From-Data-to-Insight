@@ -1,0 +1,39 @@
+{
+  "synthetic_data": true,
+  "unit_of_analysis": "batch",
+  "input_sha256": "4ecc6c5c57b2c6083a896d8ff84c5ea9881319216abc27f356cb2dad4f365c0a",
+  "rows": 16,
+  "measured_strength": 15,
+  "missing_strength": 1,
+  "missing_moisture": 0,
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "Did overall measured mean strength change?",
+      "result_ref": "period-summary.csv",
+      "status": "observed_change",
+      "limit": "Means use measured batches only."
+    },
+    {
+      "id": "Q02",
+      "question": "Does the same direction appear within each shift?",
+      "result_ref": "shift-summary.csv",
+      "status": "not_supported",
+      "limit": "Inspect cell counts, coverage and measured shift shares."
+    },
+    {
+      "id": "Q03",
+      "question": "How does moisture co-vary with strength?",
+      "result_ref": "pairs.csv; moisture-strength.png",
+      "status": "descriptive_only",
+      "limit": "Complete pairs only; pooled association is not a causal effect."
+    },
+    {
+      "id": "Q04",
+      "question": "What produced the apparent overall change?",
+      "result_ref": null,
+      "status": "unresolved",
+      "limit": "Check measurement coverage and compare independent comparable batches."
+    }
+  ]
+}

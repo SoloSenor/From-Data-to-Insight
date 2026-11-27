@@ -1,0 +1,57 @@
+{
+  "synthetic": true,
+  "seed": 39,
+  "diagnostic_splits": {
+    "row": {
+      "train_rows": 63,
+      "eval_rows": 21,
+      "train_batches": 24,
+      "eval_batches": 12,
+      "shared_batches": 8,
+      "eval_rows_seen_batch": 9,
+      "batch_memory_mae": 2.857142857142857,
+      "baseline_mae": 5.666666666666667,
+      "linear_mae": 2.2075258397932798
+    },
+    "group": {
+      "train_rows": 63,
+      "eval_rows": 21,
+      "train_batches": 21,
+      "eval_batches": 7,
+      "shared_batches": 0,
+      "eval_rows_seen_batch": 0,
+      "batch_memory_mae": 5.214285714285714,
+      "baseline_mae": 5.214285714285714,
+      "linear_mae": 2.7520545085311943
+    }
+  },
+  "forward": {
+    "validation_start": 21,
+    "test_start": 29,
+    "train": {
+      "train_rows": 60,
+      "eval_rows": 24,
+      "train_batches": 20,
+      "eval_batches": 8,
+      "shared_batches": 0,
+      "eval_rows_seen_batch": 0
+    },
+    "validation": {
+      "baseline_mae": 4.5,
+      "linear_mae": 3.4477225672877854
+    },
+    "locked_model": "linear",
+    "refit_after_validation": false,
+    "test": {
+      "train_rows": 60,
+      "eval_rows": 24,
+      "train_batches": 20,
+      "eval_batches": 8,
+      "shared_batches": 0,
+      "eval_rows_seen_batch": 0
+    },
+    "test_mae": 3.5949792960662545,
+    "test_reference_baseline_mae": 6.0,
+    "test_mean_signed_error": 3.3047360248447237
+  }
+}

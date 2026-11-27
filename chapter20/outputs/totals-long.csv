@@ -1,0 +1,8 @@
+site_id,month,kg,shipment_count
+001,Feb,110,1
+001,Jan,150,2
+002,Feb,0,1
+002,Jan,80,1
+003,Feb,60,1
+009,Feb,10,1
+009,Jan,20,1

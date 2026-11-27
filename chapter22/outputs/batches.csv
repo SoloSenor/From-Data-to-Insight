@@ -1,0 +1,6 @@
+batch_id,mass_10g,line,sample_rows,measured_rows,mean_iron_pct
+001,1250,L1,2,2,67.000
+002,0,L1,1,1,0.000
+003,,L2,0,0,
+004,750,L2,1,0,
+005,325,L1,1,1,65.500

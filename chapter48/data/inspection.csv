@@ -1,0 +1,5 @@
+period,group,checks,rechecks
+before,A,100,10
+before,B,300,90
+after,A,300,36
+after,B,100,32

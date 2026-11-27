@@ -1,0 +1,14 @@
+row_id,sample_id,test_id,replicate,product,moisture_pct,screen
+R01,S01,M,1,A,7.0,inside
+R03,S01,M,2,A,7.1,inside
+R04,S02,M,1,A,7.2,inside
+R05,S03,M,1,A,7.3,inside
+R06,S04,M,1,A,7.4,inside
+R07,S05,M,1,A,7.5,inside
+R08,S06,M,1,A,12.0,flagged
+R13,S10,M,1,B,10.0,inside
+R14,S11,M,1,B,10.1,inside
+R15,S12,M,1,B,10.2,inside
+R16,S13,M,1,B,10.3,inside
+R17,S14,M,1,B,10.4,inside
+R20,S16,M,1,C,5.0,small_group

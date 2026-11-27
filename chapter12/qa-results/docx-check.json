@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source_document_sha256": "62e39746b742d3f00a937eb0e1f9003ca334ce31d03ed12dc95bd5a78d4e043a",
+  "source_document_unchanged": true,
+  "standalone_chapter": true,
+  "four_existing_style_definitions_unchanged": true,
+  "preserved_style_names": [
+    "Heading 1",
+    "Heading 2",
+    "Python Code",
+    "Python Output"
+  ],
+  "code_output_lines_round_trip_matched": 353,
+  "fenced_blocks": 101,
+  "table_count": 3,
+  "paragraph_count": 617,
+  "all_code_output_ascii_ltr_monospace": true,
+  "word_application_tested": false
+}

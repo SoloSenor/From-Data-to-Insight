@@ -1,0 +1,19 @@
+{
+  "sql_batches": 5,
+  "api_records": 5,
+  "api_pages": [
+    1,
+    2
+  ],
+  "missing_sql_mass": 1,
+  "batch_result_states": {
+    "measured": 3,
+    "missing_measurement": 1,
+    "no_api_record": 1
+  },
+  "unmatched_api_records": 1,
+  "input_sha256": {
+    "batches.sql": "e48a26ac1f815f5115f832b3ce7f4d842490e8ae8f7dc1bf2eebc46ffd2bdbde",
+    "api-pages.json": "0f8d84a7d54c861f3ed22109971d71d3eaef9be72973bb36c4e0dd8c40c63bab"
+  }
+}

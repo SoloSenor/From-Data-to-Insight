@@ -1,0 +1,312 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "Does the H1 increase hold across reasonable definitions?\nChange = 2024 minus 2023\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "Calendar, records, measured: 24 23 22\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "Method B starts: 2024-07\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "h1_mean +27.5 N\nh1_median -3.0 N\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "report.html interactive\npreview.png static\nreport-summary.json machine-readable\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "scatter strength_n\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "1 lines+markers\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "2023-01-01 2024-12-01 24\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "[296, None, 300] False\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "Method A Method B date\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "2024-07-01 dot\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "Complete 3-month mean dash False\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "Sensitivity flag diamond (430.0,)\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "Change (N)\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "0 (4, -3)\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "%{y:.1f} N<extra></extra>\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "[6, 4, 'A', 'A']\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "5 5 5\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "NA +0.0 -5.0\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "False True\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "stable_within_scope\ninsufficient_data\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "True True\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "True False\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "month, method, strength_n\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "A &lt; B &amp; C\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "Mean: +27.5 N; median: -3.0 N\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "True 5\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "sensitive across 5 scenarios\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "sensitive\npreview.png, report-summary.json, report.html\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "sensitive\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "22/24 calendar months measured\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "2024-02 absent\n2024-04 blank\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "break\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "h1_mean +27.5 N\nh1_median -3.0 N\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "Reference: 0\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "3 3 -4.0 N\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "Up: 2 Down: 3\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "A,B False\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "False 2\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "0\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "Observation: H1 mean change +27.5 N\nInterpretation: sensitive\nNext check: verify the flagged month and recover missing data\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "KeyError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "",
+      "exception": "IndexError"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "0.0\n",
+      "exception": null,
+      "correct_stdout": "NA\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "2024-07\n",
+      "exception": null,
+      "correct_stdout": "break\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "up\n",
+      "exception": null,
+      "correct_stdout": "sensitive\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "0\n"
+    }
+  ]
+}

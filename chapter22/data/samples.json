@@ -1,0 +1,1 @@
+{"batches":[{"batch_id":"001","samples":[{"sample_id":"S1","iron_pct":67.1},{"sample_id":"S2","iron_pct":66.9}]},{"batch_id":"002","samples":[{"sample_id":"S1","iron_pct":0}]},{"batch_id":"003","samples":[]},{"batch_id":"004","samples":[{"sample_id":"S1","iron_pct":null}]},{"batch_id":"005","samples":[{"sample_id":"S1","iron_pct":65.5}]}]}

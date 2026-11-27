@@ -1,0 +1,86 @@
+{
+  "synthetic": true,
+  "validation_start_day": 25,
+  "test_start_day": 33,
+  "train": {
+    "rows": 24,
+    "numeric_missing": [
+      2,
+      3
+    ],
+    "category_missing": 2,
+    "category_unseen": 0,
+    "learned_medians": [
+      9.5,
+      8.0
+    ],
+    "learned_scale_means": [
+      9.875,
+      7.833333333333333
+    ],
+    "learned_category": [
+      "A"
+    ],
+    "learned_categories": [
+      "A",
+      "B"
+    ]
+  },
+  "validation": {
+    "rows": 8,
+    "numeric_missing": [
+      1,
+      1
+    ],
+    "category_missing": 0,
+    "category_unseen": 0,
+    "learned_medians": [
+      9.5,
+      8.0
+    ],
+    "learned_scale_means": [
+      9.875,
+      7.833333333333333
+    ],
+    "learned_category": [
+      "A"
+    ],
+    "learned_categories": [
+      "A",
+      "B"
+    ]
+  },
+  "test": {
+    "rows": 10,
+    "numeric_missing": [
+      1,
+      2
+    ],
+    "category_missing": 1,
+    "category_unseen": 3,
+    "learned_medians": [
+      9.5,
+      8.0
+    ],
+    "learned_scale_means": [
+      9.875,
+      7.833333333333333
+    ],
+    "learned_category": [
+      "A"
+    ],
+    "learned_categories": [
+      "A",
+      "B"
+    ]
+  },
+  "validation_mae": {
+    "1.0": 1.3571784127623365,
+    "10.0": 3.2184497087402386
+  },
+  "selected_alpha": 1.0,
+  "test_mae": 3.04010776269727,
+  "test_baseline_mae": 7.6,
+  "baseline": 67.55,
+  "refit_after_validation": false
+}

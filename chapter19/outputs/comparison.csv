@@ -1,0 +1,4 @@
+product,screen_status,raw_valid_n,raw_valid_mean,baseline_n,baseline_mean,flagged_n,sensitivity_n,sensitivity_mean,lower,upper
+A,evaluated,11,7.7364,7,7.9286,1,6,7.2500,6.7000,7.9000
+B,evaluated,5,10.2000,5,10.2000,0,5,10.2000,9.8000,10.6000
+C,small_group,1,5.0000,1,5.0000,0,1,5.0000,,

@@ -1,0 +1,313 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "{'A': 2, 'B': 1}\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "A L1 13\nA L2 8\nB L1 10\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "[{'shift': 'A', 'tons': 13}, {'shift': 'B', 'tons': 8}]\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "[('A', 3), ('B', 13)]\n[('B', 13), ('A', 3)]\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "default rows: 2\nA 2\nUNKNOWN 1\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "rows: {'A': 2, 'B': 1}\nrecorded: {'A': 1, 'B': 1}\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "[0, 0]\n[0, <NA>]\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "True {'A': 2, 'B': 1}\nFalse {'A': 2, 'B': 1, 'C': 0}\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "shift  rows  valid  avg_tons\n    A     2      1      10.0\n    B     2      2       7.0\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "       mean  median\nshift              \nA      10.0     4.0\nB       9.0     9.0\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "       count   std\nshift             \nA          2  2.83\nB          1   NaN\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "rows: True\ntons: True\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "{'A': 6.0, 'B': 9.0}\n{10: 6.0, 20: 9.0, 30: 6.0}\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "[-2.0, 2.0, nan, 0.0]\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "[0.25, 0.75, nan]\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "['P01', 'P03']\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "shift  checked  small\n    A        7  False\n    A       14  False\n    B        2   True\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "item: 82.00%\nbatch: 90.00%\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "weighted: 60.0%\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "checked: [5, 0, <NA>]\nrate: [0.0, <NA>, <NA>]\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "pooled: 85.00%; equal-shift: 84.71%\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "   checked  passed  rate\nA       10       9   0.9\nB     1000     900   0.9\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "product  easy  hard\nshift              \nA         0.9   0.2\nB         0.8   0.1\n{'A': 0.2636, 'B': 0.7364}\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "{'A': '55.0%', 'B': '45.0%'}\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "all: 82%\nlarge-only: 80%\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "{'batch': 'string', 'shift': 'string', 'checked': 'Int64', 'passed': 'Int64'}\nmissing shifts: 1\nmissing counts: 2\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "P01 100.00% 82.00% 18.00%\nP02 80.00% 82.00% -2.00%\nP03 NA 82.00% NA\nP04 NA 82.00% NA\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "rows: 10 10 10\nchecked: 260 260\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "80 OK 82.00%\n120 LOW_N 82.00%\n150 LOW_N 82.00%\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "shift rows rec elig chk pass item% batch% flag\nA 4 3 2 100 82 82.00% 90.00% LOW_N\nB 3 3 3 140 122 87.14% 86.67% OK\nC 2 1 0 0 0 NA NA NO_CHECK\nUNKNOWN 1 1 1 20 17 85.00% 85.00% LOW_N\nALL 10 8 6 260 221 85.00% 87.50% OK\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "  shift line  tons\n0     A   L1     8\n1     A   L2     2\n2     B   L1     7\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "3 2 1\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "3 3 True\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "{'A': 0, 'B': 2, 'C': 0} True\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "{'A': 0, 'B': None}\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "[-3.0, 0.0, 0.0, 4.0]\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "[0.4, 0.6, nan]\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "25.00% 43.33% True\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "72.0%\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "[0.55, nan]\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "260 85.00%\n240 85.00%\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "['P04', 'P08'] True\n['P03', 'P09'] True\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "KeyError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "[nan, nan]\n",
+      "exception": null,
+      "correct_stdout": "[6.0, 6.0]\n"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "[0]\n",
+      "exception": null,
+      "correct_stdout": "[<NA>]\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "90%\n",
+      "exception": null,
+      "correct_stdout": "82%\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "2\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "40%\n",
+      "exception": null,
+      "correct_stdout": "80%\n"
+    }
+  ]
+}

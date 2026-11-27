@@ -1,0 +1,91 @@
+{
+  "scope": "Synthetic census benchmark; not evidence for operational use",
+  "seed": 30,
+  "stages": {
+    "target": {
+      "n": 120,
+      "events": 24,
+      "rate": 0.2
+    },
+    "frame": {
+      "n": 100,
+      "events": 16,
+      "rate": 0.16
+    },
+    "respondents": {
+      "n": 96,
+      "events": 12,
+      "rate": 0.125
+    }
+  },
+  "gaps": {
+    "frame_minus_target": -0.04000000000000001,
+    "respondents_minus_frame": -0.035,
+    "respondents_minus_target": -0.07500000000000001
+  },
+  "by_stratum": {
+    "target": {
+      "day": {
+        "n": 80,
+        "events": 8,
+        "rate": 0.1
+      },
+      "night": {
+        "n": 40,
+        "events": 16,
+        "rate": 0.4
+      }
+    },
+    "frame": {
+      "day": {
+        "n": 80,
+        "events": 8,
+        "rate": 0.1
+      },
+      "night": {
+        "n": 20,
+        "events": 8,
+        "rate": 0.4
+      }
+    },
+    "respondents": {
+      "day": {
+        "n": 80,
+        "events": 8,
+        "rate": 0.1
+      },
+      "night": {
+        "n": 16,
+        "events": 4,
+        "rate": 0.25
+      }
+    }
+  },
+  "draws": {
+    "srs": {
+      "n": 12,
+      "events": 1,
+      "rate": 0.08333333333333333
+    },
+    "stratified": {
+      "n": 12,
+      "events": 3,
+      "rate": 0.25
+    },
+    "stratified_frame_weighted": 0.1,
+    "cluster": {
+      "n": 30,
+      "events": 3,
+      "rate": 0.1
+    },
+    "selected_clusters": [
+      "C09",
+      "C05",
+      "C01"
+    ]
+  },
+  "frame_stratum_sizes": {
+    "day": 80,
+    "night": 20
+  }
+}

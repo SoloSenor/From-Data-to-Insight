@@ -1,0 +1,313 @@
+{
+  "examples": [
+    {
+      "id": "A01",
+      "file": "examples/standalone/a01.py",
+      "stdout": "5\n",
+      "exception": null
+    },
+    {
+      "id": "A02",
+      "file": "examples/standalone/a02.py",
+      "stdout": "['001', '002', '003', '004', '005']\n",
+      "exception": null
+    },
+    {
+      "id": "A03",
+      "file": "examples/standalone/a03.py",
+      "stdout": "[('L1',)]\n",
+      "exception": null
+    },
+    {
+      "id": "A04",
+      "file": "examples/standalone/a04.py",
+      "stdout": "[('a',), ('b',)]\n",
+      "exception": null
+    },
+    {
+      "id": "A05",
+      "file": "examples/standalone/a05.py",
+      "stdout": "(None, 1)\n",
+      "exception": null
+    },
+    {
+      "id": "A06",
+      "file": "examples/standalone/a06.py",
+      "stdout": "(3, 2, 12)\n",
+      "exception": null
+    },
+    {
+      "id": "A07",
+      "file": "examples/standalone/a07.py",
+      "stdout": "[('A', 4)]\n",
+      "exception": null
+    },
+    {
+      "id": "A08",
+      "file": "examples/standalone/a08.py",
+      "stdout": "[('L1', 2), ('L2', 3), ('L3', 0)]\n",
+      "exception": null
+    },
+    {
+      "id": "A09",
+      "file": "examples/standalone/a09.py",
+      "stdout": "1\n",
+      "exception": null
+    },
+    {
+      "id": "A10",
+      "file": "examples/standalone/a10.py",
+      "stdout": "L1\n",
+      "exception": null
+    },
+    {
+      "id": "A11",
+      "file": "examples/standalone/a11.py",
+      "stdout": "Int64 [12, 0, <NA>, 8, 10]\n",
+      "exception": null
+    },
+    {
+      "id": "A12",
+      "file": "examples/standalone/a12.py",
+      "stdout": "[2, 2, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "A13",
+      "file": "examples/standalone/a13.py",
+      "stdout": "['001', 'north']\n",
+      "exception": null
+    },
+    {
+      "id": "A14",
+      "file": "examples/standalone/a14.py",
+      "stdout": "page=1&line=L+1\n",
+      "exception": null
+    },
+    {
+      "id": "A15",
+      "file": "examples/standalone/a15.py",
+      "stdout": "200 application/json\n",
+      "exception": null
+    },
+    {
+      "id": "A16",
+      "file": "examples/standalone/a16.py",
+      "stdout": "2 2\n",
+      "exception": null
+    },
+    {
+      "id": "A17",
+      "file": "examples/standalone/a17.py",
+      "stdout": "HTTP 404\n",
+      "exception": null
+    },
+    {
+      "id": "A18",
+      "file": "examples/standalone/a18.py",
+      "stdout": "[(True, None), (True, 0), (False, None)]\n",
+      "exception": null
+    },
+    {
+      "id": "A19",
+      "file": "examples/standalone/a19.py",
+      "stdout": "[1, 2] ['001', '002', '004', '005', '999']\n",
+      "exception": null
+    },
+    {
+      "id": "A20",
+      "file": "examples/standalone/a20.py",
+      "stdout": "[1, 2] 0\n",
+      "exception": null
+    },
+    {
+      "id": "A21",
+      "file": "examples/standalone/a21.py",
+      "stdout": "Pagination loop\n",
+      "exception": null
+    },
+    {
+      "id": "A22",
+      "file": "examples/standalone/a22.py",
+      "stdout": "[0.25, 0.5, 1.0, 2.0, 2, 2]\n",
+      "exception": null
+    },
+    {
+      "id": "A23",
+      "file": "examples/standalone/a23.py",
+      "stdout": "Pagination limit exceeded\n",
+      "exception": null
+    },
+    {
+      "id": "A24",
+      "file": "examples/standalone/a24.py",
+      "stdout": "[(401, False), (404, False), (429, True), (503, True)]\n",
+      "exception": null
+    },
+    {
+      "id": "A25",
+      "file": "examples/standalone/a25.py",
+      "stdout": "token configured: True\n",
+      "exception": null
+    },
+    {
+      "id": "A26",
+      "file": "examples/standalone/a26.py",
+      "stdout": "['measured', 'measured', 'no_api_record', 'missing_measurement', 'measured']\n",
+      "exception": null
+    },
+    {
+      "id": "A27",
+      "file": "examples/standalone/a27.py",
+      "stdout": "5 5 [1, 2]\n",
+      "exception": null
+    },
+    {
+      "id": "A28",
+      "file": "examples/standalone/a28.py",
+      "stdout": "[3, 1, 1]\n",
+      "exception": null
+    },
+    {
+      "id": "A29",
+      "file": "examples/standalone/a29.py",
+      "stdout": "['999']\n",
+      "exception": null
+    },
+    {
+      "id": "A30",
+      "file": "examples/standalone/a30.py",
+      "stdout": "001 0.0\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "4\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "{'L1': 12, 'L2': 18}\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "[('L2',)]\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "['002']\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "3 None\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "[1, 2] 5\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "True [1]\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "[1, 2]\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "['no_api_record', 'missing_measurement']\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "['999']\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "['analysis.csv', 'quality.json', 'unmatched-api.csv']\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "['api-pages.json', 'batches.sql']\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "OperationalError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ProgrammingError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "SourceError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "0\n",
+      "exception": null,
+      "correct_stdout": "1\n"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "0\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "2\n",
+      "exception": null,
+      "correct_stdout": "5\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "[67]\n",
+      "exception": null,
+      "correct_stdout": "[0, 67]\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "2\n"
+    }
+  ]
+}

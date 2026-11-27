@@ -1,0 +1,313 @@
+{
+  "examples": [
+    {
+      "id": "A01",
+      "file": "examples/standalone/a01.py",
+      "stdout": "12.5\n",
+      "exception": null
+    },
+    {
+      "id": "A02",
+      "file": "examples/standalone/a02.py",
+      "stdout": "['001', '002', '003', '004', '005']\n",
+      "exception": null
+    },
+    {
+      "id": "A03",
+      "file": "examples/standalone/a03.py",
+      "stdout": "['id', 'mass']\n",
+      "exception": null
+    },
+    {
+      "id": "A04",
+      "file": "examples/standalone/a04.py",
+      "stdout": "'part A; part B\\nchecked'\n",
+      "exception": null
+    },
+    {
+      "id": "A05",
+      "file": "examples/standalone/a05.py",
+      "stdout": "NA True\n",
+      "exception": null
+    },
+    {
+      "id": "A06",
+      "file": "examples/standalone/a06.py",
+      "stdout": "(5, 1) 001\n",
+      "exception": null
+    },
+    {
+      "id": "A07",
+      "file": "examples/standalone/a07.py",
+      "stdout": "[0, <NA>] Int64\n",
+      "exception": null
+    },
+    {
+      "id": "A08",
+      "file": "examples/standalone/a08.py",
+      "stdout": "4 23.25\n",
+      "exception": null
+    },
+    {
+      "id": "A09",
+      "file": "examples/standalone/a09.py",
+      "stdout": "[1250, 0, <NA>, 750, 325]\n",
+      "exception": null
+    },
+    {
+      "id": "A10",
+      "file": "examples/standalone/a10.py",
+      "stdout": "['batches', 'schema']\n",
+      "exception": null
+    },
+    {
+      "id": "A11",
+      "file": "examples/standalone/a11.py",
+      "stdout": "001 L1\n",
+      "exception": null
+    },
+    {
+      "id": "A12",
+      "file": "examples/standalone/a12.py",
+      "stdout": "[('batches', 5), ('schema', 2)]\n",
+      "exception": null
+    },
+    {
+      "id": "A13",
+      "file": "examples/standalone/a13.py",
+      "stdout": "['batch_id', 'mass'] 001\n",
+      "exception": null
+    },
+    {
+      "id": "A14",
+      "file": "examples/standalone/a14.py",
+      "stdout": "1 n 000\n",
+      "exception": null
+    },
+    {
+      "id": "A15",
+      "file": "examples/standalone/a15.py",
+      "stdout": "['batches', 'notes']\n",
+      "exception": null
+    },
+    {
+      "id": "A16",
+      "file": "examples/standalone/a16.py",
+      "stdout": "['batches'] 5\n",
+      "exception": null
+    },
+    {
+      "id": "A17",
+      "file": "examples/standalone/a17.py",
+      "stdout": "5 ['001', '001', '002', '004', '005']\n",
+      "exception": null
+    },
+    {
+      "id": "A18",
+      "file": "examples/standalone/a18.py",
+      "stdout": "True None\nFalse None\n",
+      "exception": null
+    },
+    {
+      "id": "A19",
+      "file": "examples/standalone/a19.py",
+      "stdout": "[3, 3]\n",
+      "exception": null
+    },
+    {
+      "id": "A20",
+      "file": "examples/standalone/a20.py",
+      "stdout": "{\"batch_id\": \"001\", \"iron_pct\": null}\n",
+      "exception": null
+    },
+    {
+      "id": "A21",
+      "file": "examples/standalone/a21.py",
+      "stdout": "1 0\n",
+      "exception": null
+    },
+    {
+      "id": "A22",
+      "file": "examples/standalone/a22.py",
+      "stdout": "[0, <NA>] Int64\n",
+      "exception": null
+    },
+    {
+      "id": "A23",
+      "file": "examples/standalone/a23.py",
+      "stdout": "['id']\n",
+      "exception": null
+    },
+    {
+      "id": "A24",
+      "file": "examples/standalone/a24.py",
+      "stdout": "int64 True\n",
+      "exception": null
+    },
+    {
+      "id": "A25",
+      "file": "examples/standalone/a25.py",
+      "stdout": "round trip ok\n",
+      "exception": null
+    },
+    {
+      "id": "A26",
+      "file": "examples/standalone/a26.py",
+      "stdout": "[2, 3]\n",
+      "exception": null
+    },
+    {
+      "id": "A27",
+      "file": "examples/standalone/a27.py",
+      "stdout": "id;mass\n001;1,5\n002;\n",
+      "exception": null
+    },
+    {
+      "id": "A28",
+      "file": "examples/standalone/a28.py",
+      "stdout": "5 5\n4 2325\n",
+      "exception": null
+    },
+    {
+      "id": "A29",
+      "file": "examples/standalone/a29.py",
+      "stdout": "0 <NA>\n0 1\n",
+      "exception": null
+    },
+    {
+      "id": "A30",
+      "file": "examples/standalone/a30.py",
+      "stdout": "['batches.csv', 'metadata.xlsx', 'samples.json']\n1\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "005\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "['003']\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "2325 4\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "['003', '004']\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "['003']\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "1 1\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "False\nTrue\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "007\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "True False\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "67.0\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "['batches.csv', 'batches.parquet', 'lineage.json', 'samples.csv', 'samples.parquet']\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "UnicodeDecodeError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "KeyError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "001\n"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "True\n",
+      "exception": null,
+      "correct_stdout": "False\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "0\n",
+      "exception": null,
+      "correct_stdout": "<NA>\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "2\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": ",id\n",
+      "exception": null,
+      "correct_stdout": "id\n"
+    }
+  ]
+}

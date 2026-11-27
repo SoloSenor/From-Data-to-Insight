@@ -1,0 +1,9 @@
+Synthetic QC teaching report
+raw_rows=20
+event_keys=17
+copy_rows=2
+conflict_events=1
+conflict_rows=3
+baseline_rows=13
+flagged_rows=1
+Flags are retained in the baseline. Not for product release.

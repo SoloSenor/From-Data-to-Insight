@@ -1,0 +1,90 @@
+{
+  "independent": {
+    "design": "independent_means",
+    "reference": [
+      8,
+      9,
+      11,
+      12,
+      12,
+      15,
+      16
+    ],
+    "candidate": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ]
+  },
+  "paired": {
+    "design": "paired_means",
+    "pairs": {
+      "P1": [
+        9,
+        10
+      ],
+      "P2": [
+        12,
+        13
+      ],
+      "P3": [
+        16,
+        15
+      ],
+      "P4": [
+        18,
+        21
+      ],
+      "P5": [
+        20,
+        22
+      ],
+      "P6": [
+        28,
+        30
+      ]
+    }
+  },
+  "binary": {
+    "design": "binary_independent",
+    "table": [
+      [
+        2,
+        18
+      ],
+      [
+        7,
+        13
+      ]
+    ]
+  },
+  "multiple": {
+    "design": "independent_multiple_means",
+    "groups": {
+      "A": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "B": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "C": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  }
+}

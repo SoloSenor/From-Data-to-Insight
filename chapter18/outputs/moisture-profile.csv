@@ -1,0 +1,5 @@
+shift_group,rows,applicable,observed,missing,unknown,invalid,not_applicable,coverage_pct,mean_observed_pct
+ALL,14,13,8,2,1,2,1,61.54,7.55
+A,6,6,4,1,1,0,0,66.67,6.13
+B,7,6,3,1,0,2,1,50.00,9.13
+UNMAPPED,1,1,1,0,0,0,0,100.00,8.50

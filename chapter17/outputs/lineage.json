@@ -1,0 +1,13 @@
+{
+  "source_name": "batches.csv",
+  "source_sha256": "8749b77a8617bbd4bfde1bcddd446d50aae14fdab68f76036025be5c8131f89f",
+  "source_bytes": 720,
+  "audit_as_of": "2026-11-20T12:00:00Z",
+  "rule_version": "qc-batches-v1",
+  "max_lag_hours": 24,
+  "action": "profile_and_validate_no_source_changes",
+  "rows": 12,
+  "flagged_rows": 10,
+  "unflagged_rows": 2,
+  "findings": 12
+}

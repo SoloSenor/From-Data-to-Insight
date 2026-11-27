@@ -1,0 +1,12 @@
+{
+  "last_start_day": 14,
+  "followup_days": 7,
+  "snapshot_day": 21,
+  "min_per_arm": 1900,
+  "min_gain": 0.02,
+  "max_harm": 0.01,
+  "srm_alpha": 0.001,
+  "value_per_conversion": 8,
+  "cost_per_complaint": 12,
+  "cost_per_unit": 0.1
+}

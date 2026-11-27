@@ -1,0 +1,25 @@
+{
+  "input_sha256": "4ecc6c5c57b2c6083a896d8ff84c5ea9881319216abc27f356cb2dad4f365c0a",
+  "reversal": true,
+  "reference_weights": {
+    "baseline_measured": {
+      "day": 0.75,
+      "night": 0.25
+    },
+    "equal_shift": {
+      "day": 0.5,
+      "night": 0.5
+    },
+    "current_measured": {
+      "day": 0.2857142857142857,
+      "night": 0.7142857142857143
+    }
+  },
+  "decomposition": {
+    "reference": "baseline_measured",
+    "within_shift_n": 10.0,
+    "composition_at_current_means_n": -27.85714285714289,
+    "observed_change_n": -17.85714285714289
+  },
+  "limit": "Descriptive synthetic data; not causal or for product release."
+}

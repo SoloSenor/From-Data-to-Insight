@@ -1,0 +1,113 @@
+{
+  "design": "synthetic",
+  "plan": {
+    "design": "synthetic",
+    "pilot_margin_pp": 2.0,
+    "extra_after_b_rechecks": 16,
+    "seed": 50,
+    "repeats": 20000
+  },
+  "primary": {
+    "design": "synthetic",
+    "periods": [
+      "before",
+      "after"
+    ],
+    "groups": [
+      "A",
+      "B"
+    ],
+    "cells": [
+      {
+        "period": "before",
+        "group": "A",
+        "checks": 600,
+        "rechecks": 48,
+        "rate": 0.08,
+        "wilson_95": [
+          0.060869154937402234,
+          0.10447467391410638
+        ]
+      },
+      {
+        "period": "before",
+        "group": "B",
+        "checks": 2400,
+        "rechecks": 576,
+        "rate": 0.24,
+        "wilson_95": [
+          0.22333752611861996,
+          0.2574934598764967
+        ]
+      },
+      {
+        "period": "after",
+        "group": "A",
+        "checks": 2400,
+        "rechecks": 180,
+        "rate": 0.075,
+        "wilson_95": [
+          0.06512805795499021,
+          0.0862302845370275
+        ]
+      },
+      {
+        "period": "after",
+        "group": "B",
+        "checks": 600,
+        "rechecks": 135,
+        "rate": 0.225,
+        "wilson_95": [
+          0.193397072785709,
+          0.2601018627718264
+        ]
+      }
+    ],
+    "baseline_weights": [
+      0.2,
+      0.8
+    ],
+    "crude_rates": [
+      0.208,
+      0.105
+    ],
+    "fixed_mix_rates": [
+      0.20800000000000002,
+      0.19500000000000003
+    ],
+    "crude_change_pp": -10.299999999999999,
+    "fixed_mix_change_pp": -1.2999999999999985,
+    "composition_pp": -9.000000000000002,
+    "fixed_change_interval_pp": [
+      -4.274999999999999,
+      1.8083333333333347
+    ],
+    "uncertainty": {
+      "method": "independent cell binomial plug-in bootstrap",
+      "level": 0.95,
+      "weights_and_counts_fixed": true,
+      "repeats": 20000,
+      "seed": 50
+    }
+  },
+  "group_changes_pp": {
+    "A": -0.5000000000000004,
+    "B": -1.4999999999999987
+  },
+  "sensitivity": {
+    "equal_mix_change_pp": -0.9999999999999996,
+    "stress_change_pp": 0.8333333333333331,
+    "stress_interval_pp": [
+      -2.275,
+      4.008333333333333
+    ]
+  },
+  "decision": {
+    "cutoff_pp": -2.0,
+    "primary_upper_passes": false,
+    "stress_upper_passes": false,
+    "recommendation": "retain_current_control",
+    "pilot_authorized": false,
+    "release_authorized": false
+  }
+}

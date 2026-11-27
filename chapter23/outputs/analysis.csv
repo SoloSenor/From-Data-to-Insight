@@ -1,0 +1,6 @@
+batch_id,line_id,zone,mass_kg,iron_pct,result_state
+001,L1,north,12,67.1,measured
+002,L1,north,0,0.0,measured
+003,L2,south,,,no_api_record
+004,L2,south,8,,missing_measurement
+005,L2,south,10,65.5,measured

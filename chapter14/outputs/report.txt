@@ -1,0 +1,6 @@
+seed=1402,generator=PCG64,batches=4000
+scenario,n,mean_mm,read_sd_mm,avg_sd_mm,model_sd_mm,out,total,out_rate
+baseline,4,99.961,1.441,0.994,1.000,2702,16000,16.89%
+more_readings,16,99.966,1.440,0.854,0.854,10648,64000,16.64%
+less_within_noise,4,99.968,1.001,0.854,0.854,760,16000,4.75%
+shifted_center,4,100.761,1.441,0.994,1.000,3570,16000,22.31%

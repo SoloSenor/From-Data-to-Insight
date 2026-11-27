@@ -1,0 +1,10 @@
+scenario,reducer,exclude_flag,paired,expected_2023,expected_2024,recorded_2023,recorded_2024,used_2023,used_2024,methods_2023,methods_2024,same_single_method,value_2023,value_2024,delta_n,direction
+h1_mean,mean,False,False,6,6,6,5,6,4,A,A,True,305.000000,332.500000,27.500000,up
+h1_median,median,False,False,6,6,6,5,6,4,A,A,True,305.000000,302.000000,-3.000000,down
+h1_exclude_flag,mean,True,False,6,6,6,5,6,3,A,A,True,305.000000,300.000000,-5.000000,down
+h1_paired_mean,mean,False,True,6,6,6,5,4,4,A,A,True,305.500000,332.500000,27.000000,up
+h1_paired_exclude_flag,mean,True,True,6,6,6,5,3,3,A,A,True,304.000000,300.000000,-4.000000,down
+q1_mean,mean,False,False,3,3,3,2,3,2,A,A,True,302.000000,298.000000,-4.000000,down
+q2_mean,mean,False,False,3,3,3,3,3,2,A,A,True,308.000000,367.000000,59.000000,up
+q2_median,median,False,False,3,3,3,3,3,2,A,A,True,308.000000,367.000000,59.000000,up
+full_mean,mean,False,False,12,12,12,11,12,10,A,"A,B",False,309.500000,329.200000,19.700000,up

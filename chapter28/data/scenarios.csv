@@ -1,0 +1,3 @@
+model,p_event,n_runs,snapshot
+fair,0.16666666666666666,20000,2024-demo
+biased,0.25,20000,2024-demo

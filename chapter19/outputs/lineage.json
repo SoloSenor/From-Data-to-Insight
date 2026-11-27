@@ -1,0 +1,14 @@
+{
+  "input_sha256": "8088afe35ce9005094b204d9a264b0b09fb03d01be35b4448cf42b43f39426e8",
+  "raw_rows": 20,
+  "event_keys": 17,
+  "copy_rows": 2,
+  "conflict_events": 1,
+  "conflict_rows": 3,
+  "baseline_rows": 13,
+  "flagged_rows": 1,
+  "quantile_interpolation": "linear",
+  "iqr_multiplier": 1.5,
+  "minimum_group_size": 5,
+  "modified_raw_values": false
+}

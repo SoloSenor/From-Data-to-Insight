@@ -1,0 +1,37 @@
+{
+  "scope": "Synthetic balanced batches; row method is a diagnostic only",
+  "seed": 32,
+  "reps": 10000,
+  "nominal_level": 0.95,
+  "batches": 8,
+  "readings_per_batch": 5,
+  "methods": [
+    {
+      "method": "row_percentile_diagnostic",
+      "units": 40,
+      "estimate": 12.25,
+      "se": 0.4844758280271001,
+      "lower": 11.3,
+      "upper": 13.215,
+      "width": 1.9149999999999991
+    },
+    {
+      "method": "batch_percentile",
+      "units": 8,
+      "estimate": 12.25,
+      "se": 1.0845169218546702,
+      "lower": 10.25,
+      "upper": 14.375,
+      "width": 4.125
+    },
+    {
+      "method": "batch_student",
+      "units": 8,
+      "estimate": 12.25,
+      "se": 1.161126300500633,
+      "lower": 9.504372590673992,
+      "upper": 14.995627409326008,
+      "width": 5.491254818652017
+    }
+  ]
+}

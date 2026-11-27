@@ -1,0 +1,17 @@
+batch_id,period,shift,moisture_pct,strength_n
+001,baseline,day,8.0,320
+002,baseline,day,8.3,330
+003,baseline,day,8.1,340
+004,baseline,day,8.4,350
+005,baseline,day,8.2,360
+006,baseline,day,8.6,370
+007,baseline,night,9.1,280
+008,baseline,night,9.4,290
+009,current,day,8.2,350
+010,current,day,8.7,360
+011,current,night,9.2,275
+012,current,night,9.5,285
+013,current,night,9.3,295
+014,current,night,9.7,305
+015,current,night,9.4,315
+016,current,night,9.8,

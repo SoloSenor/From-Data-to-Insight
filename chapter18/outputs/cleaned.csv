@@ -1,0 +1,15 @@
+batch_id,shift,shift_state,mass_g,mass_state,moisture_pct,moisture_state
+B01,A,observed,1020,observed,8.2,observed
+B02,A,observed,1015,observed,7.9,observed
+B03,A,observed,998,observed,,missing
+B04,A,observed,,unknown,,unknown
+B05,B,observed,1015,observed,9.1,observed
+B06,B,observed,1006,observed,9.3,observed
+B07,B,observed,,not_applicable,,not_applicable
+B08,B,observed,,invalid,,invalid
+B09,A,observed,0,observed,0,observed
+B10,B,observed,1004,observed,,invalid
+B11,,invalid,1009,observed,8.5,observed
+B12,B,observed,,invalid,,missing
+B13,A,observed,1001,observed,8.4,observed
+B14,B,observed,1010,observed,9,observed

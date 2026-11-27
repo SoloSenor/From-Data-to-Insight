@@ -1,0 +1,5 @@
+status,alert,count
+present,yes,18
+present,no,2
+absent,yes,98
+absent,no,882

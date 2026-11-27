@@ -1,0 +1,105 @@
+{
+  "scope": "two synthetic inputs; not a fit test or industrial validation",
+  "baseline": {
+    "total": 1000,
+    "true_alert": 18,
+    "missed": 2,
+    "false_alert": 98,
+    "true_no_alert": 882,
+    "prior": 0.02,
+    "sensitivity": 0.9,
+    "false_positive_rate": 0.1,
+    "alert_probability": 0.116,
+    "joint_probability": 0.018,
+    "posterior": 0.15517241379310345
+  },
+  "prior_sensitivity": [
+    {
+      "prior": 0.02,
+      "alert_probability": 0.116,
+      "posterior": 0.15517241379310343
+    },
+    {
+      "prior": 0.1,
+      "alert_probability": 0.18000000000000002,
+      "posterior": 0.5
+    },
+    {
+      "prior": 0.3,
+      "alert_probability": 0.34,
+      "posterior": 0.7941176470588235
+    }
+  ],
+  "groups": 40,
+  "trials_per_group": 10,
+  "model": "Binomial with independent trials and fixed p",
+  "model_p": 0.116,
+  "histogram": [
+    {
+      "alerts": 0,
+      "groups": 7,
+      "observed_share": 0.175,
+      "model_mass": 0.29142221187205786
+    },
+    {
+      "alerts": 1,
+      "groups": 26,
+      "observed_share": 0.65,
+      "model_mass": 0.38240923729817544
+    },
+    {
+      "alerts": 2,
+      "groups": 5,
+      "observed_share": 0.125,
+      "model_mass": 0.22581178944530286
+    },
+    {
+      "alerts": 3,
+      "groups": 2,
+      "observed_share": 0.05,
+      "model_mass": 0.07901709675914063
+    },
+    {
+      "alerts": 4,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 0.018145328780662395
+    },
+    {
+      "alerts": 5,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 0.002857273491253626
+    },
+    {
+      "alerts": 6,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 0.00031244695040103757
+    },
+    {
+      "alerts": 7,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 2.342847204041393e-05
+    },
+    {
+      "alerts": 8,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 1.1528716445226308e-06
+    },
+    {
+      "alerts": 9,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 3.361817766833215e-08
+    },
+    {
+      "alerts": 10,
+      "groups": 0,
+      "observed_share": 0.0,
+      "model_mass": 4.411435078649918e-10
+    }
+  ]
+}

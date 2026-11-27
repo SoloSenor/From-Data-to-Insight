@@ -1,0 +1,4 @@
+# نقشهٔ منابع فصل ۴۰
+
+- Andreas C. Müller & Sarah Guido, *Introduction to Machine Learning with Python*، فصل ۶ «Algorithm Chains and Pipelines»، صفحات چاپی ۳۰۶ تا ۳۰۸: جداسازی برازش از ارزیابی، Pipeline و نشت در انتخاب پارامتر. از نسخهٔ پروژه استفاده شد؛ مثال بچ و نتیجه‌گیری‌های عددی این فصل مستقل و ساختگی‌اند.
+- مستندات مرجع API نسخهٔ ۱٫۵ برای مطالعهٔ تکمیلی: [Pipeline](https://scikit-learn.org/1.5/modules/generated/sklearn.pipeline.Pipeline.html)، [ColumnTransformer](https://scikit-learn.org/1.5/modules/generated/sklearn.compose.ColumnTransformer.html)، [SimpleImputer](https://scikit-learn.org/1.5/modules/generated/sklearn.impute.SimpleImputer.html)، [StandardScaler](https://scikit-learn.org/1.5/modules/generated/sklearn.preprocessing.StandardScaler.html)، [OneHotEncoder](https://scikit-learn.org/1.5/modules/generated/sklearn.preprocessing.OneHotEncoder.html).

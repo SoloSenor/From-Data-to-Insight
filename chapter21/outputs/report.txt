@@ -1,0 +1,4 @@
+Synthetic event-time audit
+input_rows=10
+included_rows=4
+included_kg=18

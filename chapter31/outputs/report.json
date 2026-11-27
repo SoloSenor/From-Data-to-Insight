@@ -1,0 +1,92 @@
+{
+  "scope": "Synthetic IID draws; not operational evidence",
+  "seed": 31,
+  "true_mean": 10.0,
+  "population_sd": 4.0,
+  "scenarios": [
+    {
+      "model": "normal",
+      "n": 5,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 10.014264715302469,
+      "empirical_se": 1.7771710676519783,
+      "theoretical_se": 1.7888543819998317,
+      "mean_estimated_se": 1.6810932159271614,
+      "covered": 9506,
+      "coverage": 0.9506,
+      "coverage_mc_se": 0.0021670173049608992,
+      "mean_interval_width": 9.334926061484389
+    },
+    {
+      "model": "normal",
+      "n": 20,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 10.009014873208478,
+      "empirical_se": 0.8874089770773056,
+      "theoretical_se": 0.8944271909999159,
+      "mean_estimated_se": 0.8833808358157634,
+      "covered": 9530,
+      "coverage": 0.953,
+      "coverage_mc_se": 0.002116388433156826,
+      "mean_interval_width": 3.6978746771313387
+    },
+    {
+      "model": "normal",
+      "n": 80,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 9.991321069265421,
+      "empirical_se": 0.44847373376153143,
+      "theoretical_se": 0.4472135954999579,
+      "mean_estimated_se": 0.4452738039072617,
+      "covered": 9479,
+      "coverage": 0.9479,
+      "coverage_mc_se": 0.0022222868851703203,
+      "mean_interval_width": 1.772590673194356
+    },
+    {
+      "model": "shifted_exponential",
+      "n": 5,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 10.000424226648924,
+      "empirical_se": 1.8023468713308641,
+      "theoretical_se": 1.7888543819998317,
+      "mean_estimated_se": 1.5503536100731297,
+      "covered": 8795,
+      "coverage": 0.8795,
+      "coverage_mc_se": 0.0032554531174630672,
+      "mean_interval_width": 8.608943384026556
+    },
+    {
+      "model": "shifted_exponential",
+      "n": 20,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 10.009185529713536,
+      "empirical_se": 0.8939453270454758,
+      "theoretical_se": 0.8944271909999159,
+      "mean_estimated_se": 0.8588260549251099,
+      "covered": 9197,
+      "coverage": 0.9197,
+      "coverage_mc_se": 0.0027175707902463192,
+      "mean_interval_width": 3.5950871830216142
+    },
+    {
+      "model": "shifted_exponential",
+      "n": 80,
+      "reps": 10000,
+      "level": 0.95,
+      "mean_of_means": 9.99226314095276,
+      "empirical_se": 0.44580998069513517,
+      "theoretical_se": 0.4472135954999579,
+      "mean_estimated_se": 0.44123297987473425,
+      "covered": 9385,
+      "coverage": 0.9385,
+      "coverage_mc_se": 0.002402451872566857,
+      "mean_interval_width": 1.756504555104261
+    }
+  ]
+}

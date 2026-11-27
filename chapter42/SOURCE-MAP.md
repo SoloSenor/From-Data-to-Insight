@@ -1,0 +1,4 @@
+# نقشهٔ منابع فصل ۴۲
+
+- **Müller & Guido، Introduction to Machine Learning with Python، فصل ۵، «Grid Search with Cross-Validation»**: مبنای تفکیک انتخاب تنظیم از برآورد نهایی و خواندن عملکرد شبکه. مثال زمانی، قرارداد تأخیر برچسب، داده و کد پروژه برای این فصل تألیف شده‌اند.
+- **مستندات scikit-learn:** [`TimeSeriesSplit`](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html) برای پنجرهٔ رو به جلو و معنای ردیفی `gap`؛ [`GridSearchCV`](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) برای `cv_results_` و `refit`؛ [معیارهای امتیازدهی](https://scikit-learn.org/stable/modules/model_evaluation.html#scoring-parameter) برای قرارداد امتیاز منفی؛ و [اعتبارسنجی تودرتو](https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html) برای تفاوت ارزیابی فرایند انتخاب و تنظیم. مثال رسمیِ تودرتو زمانی نیست و فقط برای توضیح مفهوم معرفی شده است.

@@ -1,0 +1,17 @@
+Quality audit | qc-batches-v1
+As of: 2026-11-20T12:00:00Z
+Max ingest lag: 24 h (inclusive)
+Rows: 12
+Flagged rows: 10
+Unflagged rows: 2
+Findings: 12
+Findings by rule:
+after_cutoff: 1
+duplicate_id: 2
+invalid_count: 2
+invalid_line: 1
+invalid_timestamp: 1
+late_ingest: 1
+missing: 2
+passed_gt_checked: 1
+reversed_timestamps: 1

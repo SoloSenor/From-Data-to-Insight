@@ -1,0 +1,225 @@
+{
+  "synthetic": true,
+  "fit_days": [
+    1,
+    200
+  ],
+  "validation_days": [
+    201,
+    300
+  ],
+  "test_days": [
+    301,
+    400
+  ],
+  "selected_threshold": 0.25,
+  "cost_weights": {
+    "fp": 1,
+    "fn": 6
+  },
+  "validation_ranking": {
+    "logistic": {
+      "roc_auc": 0.8681318681318682,
+      "average_precision": 0.4546068421690027,
+      "prevalence": 0.09
+    },
+    "knn_raw": {
+      "roc_auc": 0.7210012210012209,
+      "average_precision": 0.18426400759734093,
+      "prevalence": 0.09
+    },
+    "knn_scaled": {
+      "roc_auc": 0.8748473748473748,
+      "average_precision": 0.5129330943847072,
+      "prevalence": 0.09
+    }
+  },
+  "validation_grid": [
+    {
+      "threshold": 0.05,
+      "n": 100,
+      "tn": 40,
+      "fp": 51,
+      "fn": 0,
+      "tp": 9,
+      "alerts": 60,
+      "precision": 0.15,
+      "recall": 1.0,
+      "f1": 0.2608695652173913,
+      "accuracy": 0.49,
+      "cost": 51
+    },
+    {
+      "threshold": 0.1,
+      "n": 100,
+      "tn": 57,
+      "fp": 34,
+      "fn": 0,
+      "tp": 9,
+      "alerts": 43,
+      "precision": 0.20930232558139536,
+      "recall": 1.0,
+      "f1": 0.34615384615384615,
+      "accuracy": 0.66,
+      "cost": 34
+    },
+    {
+      "threshold": 0.15,
+      "n": 100,
+      "tn": 65,
+      "fp": 26,
+      "fn": 1,
+      "tp": 8,
+      "alerts": 34,
+      "precision": 0.23529411764705882,
+      "recall": 0.8888888888888888,
+      "f1": 0.37209302325581395,
+      "accuracy": 0.73,
+      "cost": 32
+    },
+    {
+      "threshold": 0.2,
+      "n": 100,
+      "tn": 69,
+      "fp": 22,
+      "fn": 3,
+      "tp": 6,
+      "alerts": 28,
+      "precision": 0.21428571428571427,
+      "recall": 0.6666666666666666,
+      "f1": 0.32432432432432434,
+      "accuracy": 0.75,
+      "cost": 40
+    },
+    {
+      "threshold": 0.25,
+      "n": 100,
+      "tn": 78,
+      "fp": 13,
+      "fn": 3,
+      "tp": 6,
+      "alerts": 19,
+      "precision": 0.3157894736842105,
+      "recall": 0.6666666666666666,
+      "f1": 0.42857142857142855,
+      "accuracy": 0.84,
+      "cost": 31
+    },
+    {
+      "threshold": 0.3,
+      "n": 100,
+      "tn": 80,
+      "fp": 11,
+      "fn": 6,
+      "tp": 3,
+      "alerts": 14,
+      "precision": 0.21428571428571427,
+      "recall": 0.3333333333333333,
+      "f1": 0.2608695652173913,
+      "accuracy": 0.83,
+      "cost": 47
+    },
+    {
+      "threshold": 0.4,
+      "n": 100,
+      "tn": 86,
+      "fp": 5,
+      "fn": 6,
+      "tp": 3,
+      "alerts": 8,
+      "precision": 0.375,
+      "recall": 0.3333333333333333,
+      "f1": 0.35294117647058826,
+      "accuracy": 0.89,
+      "cost": 41
+    },
+    {
+      "threshold": 0.5,
+      "n": 100,
+      "tn": 89,
+      "fp": 2,
+      "fn": 6,
+      "tp": 3,
+      "alerts": 5,
+      "precision": 0.6,
+      "recall": 0.3333333333333333,
+      "f1": 0.42857142857142855,
+      "accuracy": 0.92,
+      "cost": 38
+    },
+    {
+      "threshold": 0.7,
+      "n": 100,
+      "tn": 91,
+      "fp": 0,
+      "fn": 8,
+      "tp": 1,
+      "alerts": 1,
+      "precision": 1.0,
+      "recall": 0.1111111111111111,
+      "f1": 0.2,
+      "accuracy": 0.92,
+      "cost": 48
+    },
+    {
+      "threshold": 1.0,
+      "n": 100,
+      "tn": 91,
+      "fp": 0,
+      "fn": 9,
+      "tp": 0,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.91,
+      "cost": 54
+    }
+  ],
+  "test_ranking": {
+    "roc_auc": 0.8664241164241164,
+    "average_precision": 0.7580824930463723,
+    "prevalence": 0.26
+  },
+  "test": {
+    "selected": {
+      "n": 100,
+      "tn": 61,
+      "fp": 13,
+      "fn": 7,
+      "tp": 19,
+      "alerts": 32,
+      "precision": 0.59375,
+      "recall": 0.7307692307692307,
+      "f1": 0.6551724137931034,
+      "accuracy": 0.8,
+      "cost": 55
+    },
+    "default": {
+      "n": 100,
+      "tn": 71,
+      "fp": 3,
+      "fn": 12,
+      "tp": 14,
+      "alerts": 17,
+      "precision": 0.8235294117647058,
+      "recall": 0.5384615384615384,
+      "f1": 0.6511627906976745,
+      "accuracy": 0.85,
+      "cost": 75
+    },
+    "never_alert": {
+      "n": 100,
+      "tn": 74,
+      "fp": 0,
+      "fn": 26,
+      "tp": 0,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.74,
+      "cost": 156
+    }
+  }
+}

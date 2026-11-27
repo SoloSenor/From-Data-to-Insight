@@ -1,0 +1,12 @@
+{
+  "batch_rows": 5,
+  "sample_rows": 5,
+  "measured_rows": 4,
+  "known_mass_10g": 2325,
+  "mass_missing_rows": 1,
+  "input_sha256": {
+    "batches.csv": "fa89b2756469080c017fad55472bb5f87524bfb216a52dcf00083ad620cae553",
+    "metadata.xlsx": "7cf970536557d4320d8276efcc5c949fb60da9d37e272e7546e7e507cf174338",
+    "samples.json": "9781c360582b83f079942eaafbbd6dc7c0afbeef131c66a59fe91848ed72ed44"
+  }
+}

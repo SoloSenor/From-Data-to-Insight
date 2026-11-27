@@ -1,0 +1,7 @@
+Laboratory cleaning | lab-clean-v1
+Rows retained: 14
+Moisture: 8/13 observed among applicable rows
+Moisture coverage (%): 61.54
+Mean of observed moisture (%): 7.55
+Change or decision events: 30
+No imputation; not a product release decision.

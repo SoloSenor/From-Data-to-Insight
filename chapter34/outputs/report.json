@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "direction": "candidate_minus_reference",
+  "alpha": 0.05,
+  "practical_margin": 1.0,
+  "scenarios": [
+    {
+      "scenario": "clear_harm",
+      "n": 24,
+      "effect": -1.75,
+      "sd": 0.5107539184552492,
+      "se": 0.1042572070285374,
+      "df": 23,
+      "t": -16.785410331594516,
+      "p": 2.12083377619234e-14,
+      "ci_low": -1.9656724647606174,
+      "ci_high": -1.5343275352393826,
+      "reject_zero": true,
+      "practical_status": "below_harm_margin"
+    },
+    {
+      "scenario": "small_precise",
+      "n": 100,
+      "effect": 0.25,
+      "sd": 0.502518907629606,
+      "se": 0.050251890762960605,
+      "df": 99,
+      "t": 4.9749371855331,
+      "p": 2.7522004955693153e-06,
+      "ci_low": 0.15028934650277095,
+      "ci_high": 0.3497106534972291,
+      "reject_zero": true,
+      "practical_status": "within_practical_band"
+    },
+    {
+      "scenario": "useful_gain",
+      "n": 24,
+      "effect": 1.75,
+      "sd": 0.5107539184552492,
+      "se": 0.1042572070285374,
+      "df": 23,
+      "t": 16.785410331594516,
+      "p": 2.12083377619234e-14,
+      "ci_low": 1.5343275352393826,
+      "ci_high": 1.9656724647606174,
+      "reject_zero": true,
+      "practical_status": "above_benefit_margin"
+    },
+    {
+      "scenario": "wide_uncertain",
+      "n": 6,
+      "effect": 1.25,
+      "sd": 2.7386127875258306,
+      "se": 1.118033988749895,
+      "df": 5,
+      "t": 1.118033988749895,
+      "p": 0.3143726376470169,
+      "ci_low": -1.6239978631044956,
+      "ci_high": 4.123997863104496,
+      "reject_zero": false,
+      "practical_status": "practical_conclusion_uncertain"
+    }
+  ]
+}

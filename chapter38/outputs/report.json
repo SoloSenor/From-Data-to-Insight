@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "features": [
+    "intake_index"
+  ],
+  "lead_days": 1,
+  "evaluation_starts_day": 26,
+  "training_rows": 24,
+  "evaluation_rows": 10,
+  "gap_rows": 1,
+  "baseline_median": 75.0,
+  "intercept": 61.4136635354398,
+  "slope": 1.9426131511528604,
+  "mae": {
+    "baseline": 6.6,
+    "linear": 2.8062169086251103
+  },
+  "illustrative_mae_goal": 3,
+  "low_score_boundary": 70,
+  "classification": {
+    "always_no_alarm": {
+      "tp": 0,
+      "fn": 4,
+      "fp": 0,
+      "tn": 6,
+      "accuracy": 0.6,
+      "recall": 0.0
+    },
+    "thresholded_linear": {
+      "tp": 3,
+      "fn": 1,
+      "fp": 0,
+      "tn": 6,
+      "accuracy": 0.9,
+      "recall": 0.75
+    }
+  }
+}

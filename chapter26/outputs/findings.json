@@ -1,0 +1,24 @@
+{
+  "h1_direction_status": "sensitive",
+  "h1_scope": [
+    "h1_mean",
+    "h1_median",
+    "h1_exclude_flag",
+    "h1_paired_mean",
+    "h1_paired_exclude_flag"
+  ],
+  "observed_directions": [
+    "down",
+    "up"
+  ],
+  "method_change": "2024-07",
+  "full_year_method_comparable": false,
+  "note": "Descriptive only. Synthetic data. No causal or release claim.",
+  "coverage": {
+    "expected": 24,
+    "recorded": 23,
+    "measured": 22,
+    "absent": 1,
+    "blank": 1
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "examples": [
+    {
+      "id": "A01",
+      "file": "examples/standalone/a01.py",
+      "stdout": "[True, True, False]\n",
+      "exception": null
+    },
+    {
+      "id": "A02",
+      "file": "examples/standalone/a02.py",
+      "stdout": "0\n1\n",
+      "exception": null
+    },
+    {
+      "id": "A03",
+      "file": "examples/standalone/a03.py",
+      "stdout": "1\n2\n",
+      "exception": null
+    },
+    {
+      "id": "A04",
+      "file": "examples/standalone/a04.py",
+      "stdout": "False\n",
+      "exception": null
+    },
+    {
+      "id": "A05",
+      "file": "examples/standalone/a05.py",
+      "stdout": "[7]\n[8]\n",
+      "exception": null
+    },
+    {
+      "id": "A06",
+      "file": "examples/standalone/a06.py",
+      "stdout": "{'E1': 1, 'E2': 2}\n",
+      "exception": null
+    },
+    {
+      "id": "A07",
+      "file": "examples/standalone/a07.py",
+      "stdout": "3 1\n",
+      "exception": null
+    },
+    {
+      "id": "A08",
+      "file": "examples/standalone/a08.py",
+      "stdout": "8.00\n8.50\n",
+      "exception": null
+    },
+    {
+      "id": "A09",
+      "file": "examples/standalone/a09.py",
+      "stdout": "'' ('missing', None)\n'0' ('valid', 0.0)\n'NaN' ('invalid_token', None)\n",
+      "exception": null
+    },
+    {
+      "id": "A10",
+      "file": "examples/standalone/a10.py",
+      "stdout": "-0.1 outside_physical_domain\n0 valid\n100 valid\n100.1 outside_physical_domain\n",
+      "exception": null
+    },
+    {
+      "id": "A11",
+      "file": "examples/standalone/a11.py",
+      "stdout": "100.0\noutside_physical_domain\n",
+      "exception": null
+    },
+    {
+      "id": "A12",
+      "file": "examples/standalone/a12.py",
+      "stdout": "123.0 outside_physical_domain\n",
+      "exception": null
+    },
+    {
+      "id": "A13",
+      "file": "examples/standalone/a13.py",
+      "stdout": "Invalid or repeated row_id.\n",
+      "exception": null
+    },
+    {
+      "id": "A14",
+      "file": "examples/standalone/a14.py",
+      "stdout": "{'row_id': 'R9', 'raw': '123.0'}\n{'row_id': 'R9', 'raw': '123.0', 'proposed': '12.3', 'evidence': 'worksheet-88'}\n",
+      "exception": null
+    },
+    {
+      "id": "A15",
+      "file": "examples/standalone/a15.py",
+      "stdout": "[7.1, 7.4]\n",
+      "exception": null
+    },
+    {
+      "id": "A16",
+      "file": "examples/standalone/a16.py",
+      "stdout": "evaluated\n6.65 7.85\n",
+      "exception": null
+    },
+    {
+      "id": "A17",
+      "file": "examples/standalone/a17.py",
+      "stdout": "[True, False, False, True]\n",
+      "exception": null
+    },
+    {
+      "id": "A18",
+      "file": "examples/standalone/a18.py",
+      "stdout": "('small_group', None)\n",
+      "exception": null
+    },
+    {
+      "id": "A19",
+      "file": "examples/standalone/a19.py",
+      "stdout": "('zero_iqr', None)\n",
+      "exception": null
+    },
+    {
+      "id": "A20",
+      "file": "examples/standalone/a20.py",
+      "stdout": "1.75\n",
+      "exception": null
+    },
+    {
+      "id": "A21",
+      "file": "examples/standalone/a21.py",
+      "stdout": "8 8\n26 8\n",
+      "exception": null
+    },
+    {
+      "id": "A22",
+      "file": "examples/standalone/a22.py",
+      "stdout": "7.42\n",
+      "exception": null
+    },
+    {
+      "id": "A23",
+      "file": "examples/standalone/a23.py",
+      "stdout": "undefined\n",
+      "exception": null
+    },
+    {
+      "id": "A24",
+      "file": "examples/standalone/a24.py",
+      "stdout": "[-1.0, 1.0, -1.0, 1.0]\n",
+      "exception": null
+    },
+    {
+      "id": "A25",
+      "file": "examples/standalone/a25.py",
+      "stdout": "4 10.50\n3 8.00\n",
+      "exception": null
+    },
+    {
+      "id": "A26",
+      "file": "examples/standalone/a26.py",
+      "stdout": "[7, 8, 9, 10]\n[7, 8, 9, 18]\n",
+      "exception": null
+    },
+    {
+      "id": "A27",
+      "file": "examples/standalone/a27.py",
+      "stdout": "25.0%\n10.0%\n",
+      "exception": null
+    },
+    {
+      "id": "A28",
+      "file": "examples/standalone/a28.py",
+      "stdout": "[False, True]\n",
+      "exception": null
+    },
+    {
+      "id": "A29",
+      "file": "examples/standalone/a29.py",
+      "stdout": "R02 copy exclude_copy\nR03 first_payload keep\nR08 first_payload keep_flagged_for_review\nR09 first_payload exclude_unusable\nR18 copy review_conflict\n",
+      "exception": null
+    },
+    {
+      "id": "A30",
+      "file": "examples/standalone/a30.py",
+      "stdout": "A 7 7.9286 6 7.2500\nB 5 10.2000 5 10.2000\nC 1 5.0000 1 5.0000\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "[True, True, False]\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "2\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "False True\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "['B']\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "['valid', 'missing', 'invalid_token', 'outside_physical_domain']\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "('evaluated', (-1.0, 7.0))\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "False True\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "8.5 43\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "8.0\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "1\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "True\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "['R08']\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "KeyError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ZeroDivisionError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "2\n"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "1\n",
+      "exception": null,
+      "correct_stdout": "0\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "2\n",
+      "exception": null,
+      "correct_stdout": "3\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "10%\n",
+      "exception": null,
+      "correct_stdout": "20%\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "True\n",
+      "exception": null,
+      "correct_stdout": "False\n"
+    }
+  ]
+}

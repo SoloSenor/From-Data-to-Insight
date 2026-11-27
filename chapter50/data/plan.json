@@ -1,0 +1,7 @@
+{
+  "design": "synthetic",
+  "pilot_margin_pp": 2.0,
+  "extra_after_b_rechecks": 16,
+  "seed": 50,
+  "repeats": 20000
+}

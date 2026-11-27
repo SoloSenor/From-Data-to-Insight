@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "counts": {
+    "train": 42,
+    "validation": 15,
+    "test": 15
+  },
+  "validation_start": 43,
+  "test_start": 58,
+  "disallowed_feature": "recheck_score",
+  "validation_mae": {
+    "raw": 4.593862030625572,
+    "engineered_all": 0.7314587744286958,
+    "engineered_k3": 1.4069227216239326
+  },
+  "winner": "engineered_all",
+  "refit_after_validation": false,
+  "selected_by_candidate": {
+    "raw": [
+      "intake",
+      "moisture",
+      "dust_proxy",
+      "vibration",
+      "ambient"
+    ],
+    "engineered_all": [
+      "intake",
+      "moisture",
+      "dust_proxy",
+      "vibration",
+      "ambient",
+      "centered_interaction",
+      "intake_squared",
+      "moisture_squared"
+    ],
+    "engineered_k3": [
+      "intake",
+      "centered_interaction",
+      "intake_squared"
+    ]
+  },
+  "k3_training_scores": {
+    "intake": 25.70385473863222,
+    "moisture": 3.276063125632498,
+    "dust_proxy": 1.1161912610347193,
+    "vibration": 1.7107272309976667,
+    "ambient": 1.1838825945016187,
+    "centered_interaction": 233.7141973514112,
+    "intake_squared": 5.268549876773358,
+    "moisture_squared": 0.10698275922480628
+  },
+  "test_mae": 0.5080801861540588,
+  "baseline": 59.9539455,
+  "test_baseline_mae": 3.6517078999999986
+}

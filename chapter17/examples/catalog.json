@@ -1,0 +1,313 @@
+{
+  "examples": [
+    {
+      "id": "01",
+      "file": "examples/standalone/01.py",
+      "stdout": "system: Lab export\npurpose: Process monitoring\nexported_at: 2026-11-20T12:00:00Z\n",
+      "exception": null
+    },
+    {
+      "id": "02",
+      "file": "examples/standalone/02.py",
+      "stdout": "registered: 3 exported: 2\nexport IDs: ['B001', 'B003']\n",
+      "exception": null
+    },
+    {
+      "id": "03",
+      "file": "examples/standalone/03.py",
+      "stdout": "arrival delay h: 2.0\nevent age at export h: 4.0\n",
+      "exception": null
+    },
+    {
+      "id": "04",
+      "file": "examples/standalone/04.py",
+      "stdout": "same bytes: False\nsame hash: False\n",
+      "exception": null
+    },
+    {
+      "id": "05",
+      "file": "examples/standalone/05.py",
+      "stdout": "readings: 3\nbatches: 2\n",
+      "exception": null
+    },
+    {
+      "id": "06",
+      "file": "examples/standalone/06.py",
+      "stdout": "batch duplicate: [True, True, False]\npair duplicate: [False, False, False]\n",
+      "exception": null
+    },
+    {
+      "id": "07",
+      "file": "examples/standalone/07.py",
+      "stdout": "[1, 10]\n['001', '010']\n",
+      "exception": null
+    },
+    {
+      "id": "08",
+      "file": "examples/standalone/08.py",
+      "stdout": "'8' 8\n'8.0' None\n'0' 0\n'-3' None\n",
+      "exception": null
+    },
+    {
+      "id": "09",
+      "file": "examples/standalone/09.py",
+      "stdout": "percent: 94.0\nsame measure: True\n",
+      "exception": null
+    },
+    {
+      "id": "10",
+      "file": "examples/standalone/10.py",
+      "stdout": "filled: 3 rows: 4\nfield coverage: 75%\n",
+      "exception": null
+    },
+    {
+      "id": "11",
+      "file": "examples/standalone/11.py",
+      "stdout": "not received: ['B002']\nunexpected: ['B004']\npopulation coverage: 2/3\n",
+      "exception": null
+    },
+    {
+      "id": "12",
+      "file": "examples/standalone/12.py",
+      "stdout": "duplicate keys: 2\naffected rows: 5\nexcess rows: 3\n",
+      "exception": null
+    },
+    {
+      "id": "13",
+      "file": "examples/standalone/13.py",
+      "stdout": "valid range: True\nmatches reference: False\n",
+      "exception": null
+    },
+    {
+      "id": "14",
+      "file": "examples/standalone/14.py",
+      "stdout": "delay h: 1.0\nage h: 51.0\n",
+      "exception": null
+    },
+    {
+      "id": "15",
+      "file": "examples/standalone/15.py",
+      "stdout": "'0' 0\n'1000000' 1000000\n'1000001' None\n'' None\n' ' None\n",
+      "exception": null
+    },
+    {
+      "id": "16",
+      "file": "examples/standalone/16.py",
+      "stdout": "90 '95' False\n90 '90' True\n90 '' NOT_EVALUATED\n",
+      "exception": null
+    },
+    {
+      "id": "17",
+      "file": "examples/standalone/17.py",
+      "stdout": "2026-11-30T08:00:00+00:00\nINVALID_TIMESTAMP\n",
+      "exception": null
+    },
+    {
+      "id": "18",
+      "file": "examples/standalone/18.py",
+      "stdout": "86400 False\n86401 True\n",
+      "exception": null
+    },
+    {
+      "id": "19",
+      "file": "examples/standalone/19.py",
+      "stdout": "6 duplicate_id batch_id\n7 duplicate_id batch_id\n7 invalid_count passed\n",
+      "exception": null
+    },
+    {
+      "id": "20",
+      "file": "examples/standalone/20.py",
+      "stdout": "line 12 0 3\npassed 12 1 10\n",
+      "exception": null
+    },
+    {
+      "id": "21",
+      "file": "examples/standalone/21.py",
+      "stdout": "blank: 1\nparse failures: 1\n",
+      "exception": null
+    },
+    {
+      "id": "22",
+      "file": "examples/standalone/22.py",
+      "stdout": "{'L1': 6, 'L2': 5, 'L3': 1}\n",
+      "exception": null
+    },
+    {
+      "id": "23",
+      "file": "examples/standalone/23.py",
+      "stdout": "valid: 11\nmin: 2026-11-18T06:00:00+00:00\nmax: 2026-11-20T09:00:00+00:00\n",
+      "exception": null
+    },
+    {
+      "id": "24",
+      "file": "examples/standalone/24.py",
+      "stdout": "{'rows': 0, 'flagged_rows': 0, 'unflagged_rows': 0, 'findings': 0}\n",
+      "exception": null
+    },
+    {
+      "id": "25",
+      "file": "examples/standalone/25.py",
+      "stdout": "rows: 12\nsha256 hex chars: 64\nfirst record ID: B001\n",
+      "exception": null
+    },
+    {
+      "id": "26",
+      "file": "examples/standalone/26.py",
+      "stdout": "{'rows': 12, 'flagged_rows': 10, 'unflagged_rows': 2, 'findings': 12}\n",
+      "exception": null
+    },
+    {
+      "id": "27",
+      "file": "examples/standalone/27.py",
+      "stdout": "2026-11-20T12:00:00Z 1\n2026-11-20T14:00:00Z 0\n",
+      "exception": null
+    },
+    {
+      "id": "28",
+      "file": "examples/standalone/28.py",
+      "stdout": "['issues.csv', 'lineage.json', 'profile.csv', 'report.txt']\nraw unchanged: True\n",
+      "exception": null
+    },
+    {
+      "id": "29",
+      "file": "examples/standalone/29.py",
+      "stdout": "qc-batches-v1 profile_and_validate_no_source_changes\nhash matches: True\n",
+      "exception": null
+    },
+    {
+      "id": "30",
+      "file": "examples/standalone/30.py",
+      "stdout": "Quality audit | qc-batches-v1\nAs of: 2026-11-20T12:00:00Z\nMax ingest lag: 24 h (inclusive)\nRows: 12\nFlagged rows: 10\nUnflagged rows: 2\nFindings: 12\nFindings by rule:\nafter_cutoff: 1\nduplicate_id: 2\ninvalid_count: 2\ninvalid_line: 1\ninvalid_timestamp: 1\nlate_ingest: 1\nmissing: 2\npassed_gt_checked: 1\nreversed_timestamps: 1\n",
+      "exception": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": "E01",
+      "file": "examples/solutions/e01.py",
+      "stdout": "missing: ['B002', 'B004']\nunexpected: ['B005']\ncoverage: 2/4\n",
+      "exception": null
+    },
+    {
+      "id": "E02",
+      "file": "examples/solutions/e02.py",
+      "stdout": "blank: 1\nliteral zero: 2\n",
+      "exception": null
+    },
+    {
+      "id": "E03",
+      "file": "examples/solutions/e03.py",
+      "stdout": "batch only unique: False\ndistinct compound keys: 3\n",
+      "exception": null
+    },
+    {
+      "id": "E04",
+      "file": "examples/solutions/e04.py",
+      "stdout": "{'fail': 1, 'not_evaluated': 2, 'pass': 2}\n",
+      "exception": null
+    },
+    {
+      "id": "E05",
+      "file": "examples/solutions/e05.py",
+      "stdout": "empty: None\npopulated: 75%\n",
+      "exception": null
+    },
+    {
+      "id": "E06",
+      "file": "examples/solutions/e06.py",
+      "stdout": "[(7, 2), (11, 2)]\n",
+      "exception": null
+    },
+    {
+      "id": "E07",
+      "file": "examples/solutions/e07.py",
+      "stdout": "86399 False\n86400 False\n86401 True\n",
+      "exception": null
+    },
+    {
+      "id": "E08",
+      "file": "examples/solutions/e08.py",
+      "stdout": "{'blank': 1, 'invalid': 1, 'valid': 10}\nreconciled: True\n",
+      "exception": null
+    },
+    {
+      "id": "E09",
+      "file": "examples/solutions/e09.py",
+      "stdout": "late_ingest [8]\nafter_cutoff [12]\n",
+      "exception": null
+    },
+    {
+      "id": "E10",
+      "file": "examples/solutions/e10.py",
+      "stdout": "digests differ: True\nraw unchanged: True\n",
+      "exception": null
+    },
+    {
+      "id": "E11",
+      "file": "examples/solutions/e11.py",
+      "stdout": "valid passed: 10/12\nvalid pair: 9/12\n",
+      "exception": null
+    },
+    {
+      "id": "E12",
+      "file": "examples/solutions/e12.py",
+      "stdout": "{\"approved_by\": null, \"field\": \"batch_id\", \"reason\": \"Check retest or repeated export\", \"record_no\": 7, \"status\": \"open\"}\n",
+      "exception": null
+    }
+  ],
+  "intentional": [
+    {
+      "id": "X01",
+      "file": "examples/intentional/x01.py",
+      "stdout": "",
+      "exception": "ValueError"
+    },
+    {
+      "id": "X02",
+      "file": "examples/intentional/x02.py",
+      "stdout": "",
+      "exception": "ZeroDivisionError"
+    },
+    {
+      "id": "X03",
+      "file": "examples/intentional/x03.py",
+      "stdout": "",
+      "exception": "FileExistsError"
+    },
+    {
+      "id": "X04",
+      "file": "examples/intentional/x04.py",
+      "stdout": "2\n",
+      "exception": null,
+      "correct_stdout": "1\n"
+    },
+    {
+      "id": "X05",
+      "file": "examples/intentional/x05.py",
+      "stdout": "3\n",
+      "exception": null,
+      "correct_stdout": "2\n"
+    },
+    {
+      "id": "X06",
+      "file": "examples/intentional/x06.py",
+      "stdout": "100%\n",
+      "exception": null,
+      "correct_stdout": "50%\n"
+    },
+    {
+      "id": "X07",
+      "file": "examples/intentional/x07.py",
+      "stdout": "30\n",
+      "exception": null,
+      "correct_stdout": "REVERSED\n"
+    },
+    {
+      "id": "X08",
+      "file": "examples/intentional/x08.py",
+      "stdout": "[False, True, False]\n",
+      "exception": null,
+      "correct_stdout": "[True, True, False]\n"
+    }
+  ]
+}

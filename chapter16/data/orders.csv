@@ -1,0 +1,13 @@
+order_id,channel,discount_pct,net_total,units
+S01,Store,2,54,2
+S02,Store,4,50,4
+S03,Store,6,48,3
+S04,Store,8,43,5
+S05,Store,10,40,2
+S06,Store,,51,3
+W01,Web,12,125,8
+W02,Web,14,120,5
+W03,Web,16,112,9
+W04,Web,18,115,6
+W05,Web,20,105,4
+W06,Web,22,,7

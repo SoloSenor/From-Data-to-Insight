@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "browser": "HeadlessChrome/153.0.8010.12",
+  "offline": true,
+  "plotly_version": "3.0.1",
+  "timeline_traces": 4,
+  "bars": 5,
+  "table_rows": 5,
+  "positive_mean_and_negative_median": true,
+  "legend_click_hides_trace": true,
+  "external_http_requests": []
+}

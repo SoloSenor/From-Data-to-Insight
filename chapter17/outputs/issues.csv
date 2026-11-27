@@ -1,0 +1,13 @@
+record_no,rule,field
+3,missing,passed
+4,invalid_line,line
+5,passed_gt_checked,checked|passed
+6,duplicate_id,batch_id
+7,duplicate_id,batch_id
+7,invalid_count,passed
+8,late_ingest,tested_at|ingested_at
+9,reversed_timestamps,tested_at|ingested_at
+10,invalid_timestamp,tested_at
+11,invalid_count,checked
+11,missing,batch_id
+12,after_cutoff,tested_at|ingested_at

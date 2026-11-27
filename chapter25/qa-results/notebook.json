@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "matched_teaching_cells": 30,
+  "setup_output": "pandas 2.2.2",
+  "launcher_python": "3.11.16",
+  "kernel": "python3",
+  "kernel_argv": [
+    "python",
+    "-m",
+    "ipykernel_launcher",
+    "-f",
+    "{connection_file}"
+  ],
+  "nbclient": "0.11.0",
+  "nbformat": "5.10.4",
+  "published_notebook_unchanged": true
+}

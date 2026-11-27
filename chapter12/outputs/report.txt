@@ -1,0 +1,6 @@
+unit: toman
+scope,orders,gross,returned,retained
+ALL,12,5020000,1430000,3590000
+category='Books',4,1040000,350000,690000
+category='Digital',4,3500000,1050000,2450000
+category='Stationery',4,480000,30000,450000
